@@ -4279,5 +4279,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T19:04:39Z",
+  "commit_sha": "43eab70f973c3403fc9083ffb5a7080dab8d8a07",
+  "commit_message": "tutruth/relmerge: foreign prologue_storage & multi-pass regional dedupe; collapse 34 REL units (1190->1156)",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]
