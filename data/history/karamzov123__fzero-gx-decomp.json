@@ -4307,5 +4307,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T21:15:43Z",
+  "commit_sha": "0e2abeafd196b7d4cb3b55bb1e6389fac5116aa2",
+  "commit_message": "r2/dol: transfer 27 exclusive .sbss units into ar, ai, AXAux, Pad, dvdlow (data_units 3290->3263, pool 560->559)",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99984215879417,
+   "complete_data_percent": 99.99984215879417
+  }
  }
 ]

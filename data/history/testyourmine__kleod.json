@@ -254,5 +254,19 @@
    "matched_data_percent": 89.7462566125706,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T20:59:08Z",
+  "commit_sha": "02ebed99b5d3178c3c4d60a21492c55083b24b4f",
+  "commit_message": "Extract 08116888 data",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 89.81378135463784,
+   "complete_data_percent": 0.0
+  }
  }
 ]
