@@ -3045,5 +3045,19 @@
    "matched_data_percent": 43.44584491336182,
    "complete_data_percent": 43.44584491336182
   }
+ },
+ {
+  "timestamp": "2026-11-28T13:22:59Z",
+  "commit_sha": "97e512c28344df99b231f06578ff4eb7ea1b3f41",
+  "commit_message": "LH3DSprite: Decompile the unit (#885)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 75.85444,
+   "matched_code_percent": 62.214315115724496,
+   "complete_code_percent": 33.498114293699324,
+   "matched_data_percent": 43.44584491336182,
+   "complete_data_percent": 43.44584491336182
+  }
  }
 ]
