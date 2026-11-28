@@ -4293,5 +4293,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T20:14:39Z",
+  "commit_sha": "4a94c3aac7dab818ad107d4ddfaefd1727e90e81",
+  "commit_message": "r5: eliminate 117 unk_views (223->106) across 24 REL files and 22 addr_to_int in msghndlr.c",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]

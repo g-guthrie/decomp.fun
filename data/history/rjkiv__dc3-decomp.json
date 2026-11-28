@@ -2782,5 +2782,19 @@
    "matched_data_percent": 29.519987738381953,
    "complete_data_percent": 29.519987738381953
   }
+ },
+ {
+  "timestamp": "2026-11-28T19:55:50Z",
+  "commit_sha": "19ef8a70a2b73eee8a59615cf7f77f48da9e7f38",
+  "commit_message": "stlport wstring copy fix",
+  "source": "report",
+  "version": "373307D9",
+  "measures": {
+   "fuzzy_match_percent": 57.107162,
+   "matched_code_percent": 54.85262624955146,
+   "complete_code_percent": 39.02565707441518,
+   "matched_data_percent": 29.519987738381953,
+   "complete_data_percent": 29.519987738381953
+  }
  }
 ]
