@@ -2041,5 +2041,19 @@
    "matched_data_percent": 11.458802125724135,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T11:06:00Z",
+  "commit_sha": "e694f95cf05b8476d109a07a65a1d1357b6eb4fc",
+  "commit_message": "sh2: match `enSCUCtrlPrecaution`",
+  "source": "report",
+  "version": "SLUS_206.22",
+  "measures": {
+   "fuzzy_match_percent": 8.195388,
+   "matched_code_percent": 7.15887847078044,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 11.458802125724135,
+   "complete_data_percent": 0.0
+  }
  }
 ]
