@@ -4321,5 +4321,19 @@
    "matched_data_percent": 99.99984215879417,
    "complete_data_percent": 99.99984215879417
   }
+ },
+ {
+  "timestamp": "2026-11-28T21:32:24Z",
+  "commit_sha": "ef36ea685f64b8aec352a504cc3488be0b33a4fe",
+  "commit_message": "r5/rel: remove 14 addr_to_int casts across 7 REL TUs (addr_to_int 154->140)",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.9996053979197,
+   "complete_data_percent": 99.9996053979197
+  }
  }
 ]
