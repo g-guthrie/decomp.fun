@@ -4237,5 +4237,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T16:06:58Z",
+  "commit_sha": "738ea3af2a23ebddddbb08add82bb59132561eca",
+  "commit_message": "rel: collapse 6 code units across archive, spline, motasglist_b, and operation",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]
