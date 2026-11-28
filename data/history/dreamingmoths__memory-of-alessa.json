@@ -2055,5 +2055,19 @@
    "matched_data_percent": 11.458802125724135,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T11:43:41Z",
+  "commit_sha": "2e1807098c17ab6771b88e1909b497a8d856f2b2",
+  "commit_message": "sh2: match `enSCUGetRepertAttackProbability`",
+  "source": "report",
+  "version": "SLUS_206.22",
+  "measures": {
+   "fuzzy_match_percent": 8.195388,
+   "matched_code_percent": 7.15887847078044,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 11.458802125724135,
+   "complete_data_percent": 0.0
+  }
  }
 ]
