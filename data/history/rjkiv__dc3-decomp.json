@@ -2754,5 +2754,19 @@
    "matched_data_percent": 29.28945224392489,
    "complete_data_percent": 29.28945224392489
   }
+ },
+ {
+  "timestamp": "2026-11-28T14:17:57Z",
+  "commit_sha": "c22bb926073ea6ce7bb920b2374c27cc90965836",
+  "commit_message": "hamstorepanel and optionspanel matched (and songsequence::donext) (#384)",
+  "source": "report",
+  "version": "373307D9",
+  "measures": {
+   "fuzzy_match_percent": 57.096783,
+   "matched_code_percent": 54.85154484785825,
+   "complete_code_percent": 39.02565707441518,
+   "matched_data_percent": 29.519987738381953,
+   "complete_data_percent": 29.519987738381953
+  }
  }
 ]

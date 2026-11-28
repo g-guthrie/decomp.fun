@@ -4223,5 +4223,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T15:10:43Z",
+  "commit_sha": "85cc824f2f8e77ca4718f3863fd25cf80bf48cba",
+  "commit_message": "tutruth/relmerge: transitive hdecl, fresh type renames, regional append; collapse 20 REL units",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]
