@@ -4265,5 +4265,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T18:17:21Z",
+  "commit_sha": "86ef9ec748727ac376163d0035c19a103c3bb827",
+  "commit_message": "dol/rel/r5: collapse ax_rna.c (6->1) + 6 REL units and remove 42 addr_to_int casts",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]
