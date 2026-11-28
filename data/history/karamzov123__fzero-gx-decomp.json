@@ -4251,5 +4251,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-11-28T16:58:29Z",
+  "commit_sha": "63da64d3e963f74b3401c948e2f0fc57b0863c7b",
+  "commit_message": "main_rel: collapse 3 more code units across archive, motasglist_b, and live_camera",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]
