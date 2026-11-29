@@ -844,5 +844,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T08:05:37Z",
+  "commit_sha": "a06d1f462792a08813267080967d4f909593dc0e",
+  "commit_message": "Merge pull request #236 from roengstrom/menusav-card-polling",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 75.37269,
+   "matched_code_percent": 75.37268824605576,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]
