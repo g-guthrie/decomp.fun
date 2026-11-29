@@ -4405,5 +4405,19 @@
    "matched_data_percent": 99.99952647787734,
    "complete_data_percent": 99.99952647787734
   }
+ },
+ {
+  "timestamp": "2026-11-29T16:14:02Z",
+  "commit_sha": "dd1091c4dd4e6e5ff248048d4cb97b62b2b6ee28",
+  "commit_message": "Merge PR #453: headers: plain-C fallbacks for hw_regs, gx, OSFastCast and psvec",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647787734,
+   "complete_data_percent": 99.99952647787734
+  }
  }
 ]
