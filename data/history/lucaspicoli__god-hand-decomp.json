@@ -794,5 +794,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T10:36:09Z",
+  "commit_sha": "bcd8328e3995a54b78ce46fbeed51265da1060e4",
+  "commit_message": "checks: join line splices before the INCLUDE_ASM folder scan",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 59.05582,
+   "matched_code_percent": 59.05581880746883,
+   "complete_code_percent": 57.68742596039939,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]

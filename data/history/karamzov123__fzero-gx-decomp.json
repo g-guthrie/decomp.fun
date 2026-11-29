@@ -4419,5 +4419,19 @@
    "matched_data_percent": 99.99952647787734,
    "complete_data_percent": 99.99952647787734
   }
+ },
+ {
+  "timestamp": "2026-11-29T16:44:16Z",
+  "commit_sha": "8fd97a40e6bdf2b6c9b70054543e43ef7329d27f",
+  "commit_message": "r2/dol: six more TUs spell their own literals (14 data units retired)",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647787734,
+   "complete_data_percent": 99.99952647787734
+  }
  }
 ]
