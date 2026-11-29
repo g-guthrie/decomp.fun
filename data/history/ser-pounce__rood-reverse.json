@@ -1167,5 +1167,19 @@
    "matched_data_percent": 70.06211639429121,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-11-29T13:04:11Z",
+  "commit_sha": "39a944bd9b242593ba7bb72d7badba2f07152350",
+  "commit_message": "Decomp SpuRead and SpuWrite (#372)",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 96.15181,
+   "matched_code_percent": 96.15180628466803,
+   "complete_code_percent": 75.03834174487032,
+   "matched_data_percent": 70.06211639429121,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]
