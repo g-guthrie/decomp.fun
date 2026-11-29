@@ -1656,5 +1656,19 @@
    "matched_data_percent": 73.09148528311337,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T10:28:30Z",
+  "commit_sha": "bcca0cce9fe037df22850c6e896f5e69cf826ece",
+  "commit_message": "update progress",
+  "source": "report",
+  "version": "SLUS_202.28",
+  "measures": {
+   "fuzzy_match_percent": 76.402084,
+   "matched_code_percent": 70.66261691407793,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 73.09347759516481,
+   "complete_data_percent": 0.0
+  }
  }
 ]

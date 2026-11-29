@@ -1153,5 +1153,19 @@
    "matched_data_percent": 70.06211639429121,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-11-29T11:19:30Z",
+  "commit_sha": "a5b1cf525470227f68be3fd9be21bb4c5cd07062",
+  "commit_message": "Decomp func_800E3600 (#371)",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 96.144035,
+   "matched_code_percent": 96.14403659187492,
+   "complete_code_percent": 75.03834174487032,
+   "matched_data_percent": 70.06211639429121,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]
