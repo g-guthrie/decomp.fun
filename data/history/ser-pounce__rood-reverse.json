@@ -1195,5 +1195,19 @@
    "matched_data_percent": 70.0695112031354,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-11-29T20:40:46Z",
+  "commit_sha": "33c9f538252f1984e687e765af79262d96abcdb1",
+  "commit_message": "Decomp libcd",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 96.29014,
+   "matched_code_percent": 96.29014059765828,
+   "complete_code_percent": 75.03834174487032,
+   "matched_data_percent": 70.0695112031354,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]

@@ -4461,5 +4461,19 @@
    "matched_data_percent": 99.99952647825104,
    "complete_data_percent": 99.99952647825104
   }
+ },
+ {
+  "timestamp": "2026-11-29T20:21:57Z",
+  "commit_sha": "3cb43172962a90d8f39f13abcb6234776be56527",
+  "commit_message": "r2: restore THP decoder profiling array ownership",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647825104,
+   "complete_data_percent": 99.99952647825104
+  }
  }
 ]
