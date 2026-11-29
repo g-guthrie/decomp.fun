@@ -858,5 +858,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T13:28:36Z",
+  "commit_sha": "2bf8cc921e7abcad1a5fe2742222accde0c55093",
+  "commit_message": "Merge pull request #237 from roengstrom/menusav-save-list-drawers",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 75.59678,
+   "matched_code_percent": 75.59677991145016,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]

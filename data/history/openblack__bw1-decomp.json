@@ -3073,5 +3073,19 @@
    "matched_data_percent": 43.56068592736259,
    "complete_data_percent": 43.56068592736259
   }
+ },
+ {
+  "timestamp": "2026-11-29T14:12:11Z",
+  "commit_sha": "e5c3c5ed55b5d4e7ae0027cbdf9fbf19063ed469",
+  "commit_message": "TbIME: Set to Matching in every version (#919)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 76.08141,
+   "matched_code_percent": 62.4530585625226,
+   "complete_code_percent": 33.71332663114316,
+   "matched_data_percent": 43.56305599742045,
+   "complete_data_percent": 43.56305599742045
+  }
  }
 ]
