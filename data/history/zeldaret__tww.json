@@ -429,5 +429,19 @@
    "matched_data_percent": 91.22818241217946,
    "complete_data_percent": 52.30318322252874
   }
+ },
+ {
+  "timestamp": "2026-11-29T04:02:37Z",
+  "commit_sha": "86eb6266c4bdbb786a4ef4302e6a152139c66452",
+  "commit_message": "Dolphin Header Changes (#1262)",
+  "source": "report",
+  "version": "GZLE01",
+  "measures": {
+   "fuzzy_match_percent": 83.12264,
+   "matched_code_percent": 80.226205113735,
+   "complete_code_percent": 69.56519067300783,
+   "matched_data_percent": 91.22818241217946,
+   "complete_data_percent": 52.30318322252874
+  }
  }
 ]

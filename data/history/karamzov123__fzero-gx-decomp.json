@@ -4377,5 +4377,19 @@
    "matched_data_percent": 99.9996053979197,
    "complete_data_percent": 99.9996053979197
   }
+ },
+ {
+  "timestamp": "2026-11-29T04:13:44Z",
+  "commit_sha": "7f9d4e01553e5e0c2e0c78d9c16f77113522a5ee",
+  "commit_message": "r2/dol: give GCCI its native diagnostic string pool",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647787734,
+   "complete_data_percent": 99.99952647787734
+  }
  }
 ]
