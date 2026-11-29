@@ -766,5 +766,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T02:47:23Z",
+  "commit_sha": "cf0b7417ce7d2643840108fc682fa395230051d6",
+  "commit_message": "cleanup: review follow-ups for #88 and #94 to #96",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 59.03664,
+   "matched_code_percent": 59.03663902521578,
+   "complete_code_percent": 57.66824617814633,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]

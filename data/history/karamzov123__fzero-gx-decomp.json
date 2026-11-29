@@ -4363,5 +4363,19 @@
    "matched_data_percent": 99.9996053979197,
    "complete_data_percent": 99.9996053979197
   }
+ },
+ {
+  "timestamp": "2026-11-29T03:11:41Z",
+  "commit_sha": "1f119bedda5df04143c98c1e4244ad1d42786d1f",
+  "commit_message": "r1/rel: retire Sofdec conversion and library noprologue blocks",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.9996053979197,
+   "complete_data_percent": 99.9996053979197
+  }
  }
 ]
