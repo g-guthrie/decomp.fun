@@ -1592,5 +1592,19 @@
    "matched_data_percent": 11.383215905913973,
    "complete_data_percent": 2.6575637902234917
   }
+ },
+ {
+  "timestamp": "2026-11-29T23:04:55Z",
+  "commit_sha": "1ef5968e717cc99ab188ffcde81c4a6fd7230ab5",
+  "commit_message": "NoteCounter matches 100% except .sbss (#75)",
+  "source": "report",
+  "version": "SB4E01",
+  "measures": {
+   "fuzzy_match_percent": 24.004166,
+   "matched_code_percent": 21.012814909574654,
+   "complete_code_percent": 3.2207947987481775,
+   "matched_data_percent": 11.393318031354179,
+   "complete_data_percent": 2.6575637902234917
+  }
  }
 ]
