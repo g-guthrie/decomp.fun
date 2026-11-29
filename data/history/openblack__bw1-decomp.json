@@ -3101,5 +3101,19 @@
    "matched_data_percent": 43.61510878334186,
    "complete_data_percent": 43.61510878334186
   }
+ },
+ {
+  "timestamp": "2026-11-29T20:02:27Z",
+  "commit_sha": "42299f77b9c8d5fb344751163dbd0eb6d3566023",
+  "commit_message": "LHSprite: Set to Matching in every version (#920)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 76.32995,
+   "matched_code_percent": 62.70080515738202,
+   "complete_code_percent": 33.959644913518304,
+   "matched_data_percent": 43.61822633144754,
+   "complete_data_percent": 43.61822633144754
+  }
  }
 ]

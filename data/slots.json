@@ -328,7 +328,14 @@
  "n64:battletanx": {
   "leader": "melalawi/battletanx-decomp",
   "since": "2026-10-18T22:55:17+00:00",
-  "challengers": {},
+  "challengers": {
+   "thegh0stship/battletanx": {
+    "since": "2026-11-29T20:23:05+00:00",
+    "runs": 1,
+    "ahead": 1,
+    "misses": 0
+   }
+  },
   "history": []
  },
  "n64:battletanx-global-assault": {

@@ -338,5 +338,19 @@
    "matched_data_percent": 0.0,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T19:51:45Z",
+  "commit_sha": "d2f1630df910a1c89d33d8d665a8dbc296c927af",
+  "commit_message": "plaan: fixed fcv struct types. started flps2curve",
+  "source": "report",
+  "version": "SLPM_654.95",
+  "measures": {
+   "fuzzy_match_percent": 1.3871607982588363,
+   "matched_code_percent": 1.3871607982588363,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 0.0,
+   "complete_data_percent": 0.0
+  }
  }
 ]

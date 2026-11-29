@@ -4447,5 +4447,19 @@
    "matched_data_percent": 99.99952647787734,
    "complete_data_percent": 99.99952647787734
   }
+ },
+ {
+  "timestamp": "2026-11-29T20:12:16Z",
+  "commit_sha": "1685334bc176725ade172405f82f547e711d7a7e",
+  "commit_message": "r2: restore OS audio startup program ownership",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647825104,
+   "complete_data_percent": 99.99952647825104
+  }
  }
 ]
