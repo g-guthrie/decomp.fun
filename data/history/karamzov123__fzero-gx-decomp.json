@@ -4433,5 +4433,19 @@
    "matched_data_percent": 99.99952647787734,
    "complete_data_percent": 99.99952647787734
   }
+ },
+ {
+  "timestamp": "2026-11-29T19:16:25Z",
+  "commit_sha": "9f18f18fbf191ce9d30782f34fcf2c706af52a3c",
+  "commit_message": "r1: retire three redundant main_rel prologues",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647787734,
+   "complete_data_percent": 99.99952647787734
+  }
  }
 ]

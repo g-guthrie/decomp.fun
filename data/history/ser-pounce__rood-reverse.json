@@ -1181,5 +1181,19 @@
    "matched_data_percent": 70.06211639429121,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-11-29T17:59:09Z",
+  "commit_sha": "7b5bb1fb668c466b2df1d77c3126772e2130c5fe",
+  "commit_message": "Decomp CD_dma_start",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 96.2165,
+   "matched_code_percent": 96.21649742248887,
+   "complete_code_percent": 75.03834174487032,
+   "matched_data_percent": 70.0695112031354,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]

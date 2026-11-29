@@ -872,5 +872,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-29T19:14:32Z",
+  "commit_sha": "dfdf81692b2aaeba86433d9e23c35d453e4b04d9",
+  "commit_message": "Merge pull request #238 from roengstrom/menusav-list-and-title-drawers",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 75.6889,
+   "matched_code_percent": 75.68890073463768,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]
