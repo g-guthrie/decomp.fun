@@ -3087,5 +3087,19 @@
    "matched_data_percent": 43.56305599742045,
    "complete_data_percent": 43.56305599742045
   }
+ },
+ {
+  "timestamp": "2026-11-29T14:27:54Z",
+  "commit_sha": "20e9f42ecef3ba9b89e47f61fe00af429e8dfbd5",
+  "commit_message": "Font: Set to Matching in every version (#917)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 76.11114,
+   "matched_code_percent": 62.48274845967882,
+   "complete_code_percent": 33.74294013523271,
+   "matched_data_percent": 43.61510878334186,
+   "complete_data_percent": 43.61510878334186
+  }
  }
 ]
