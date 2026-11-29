@@ -4335,5 +4335,19 @@
    "matched_data_percent": 99.9996053979197,
    "complete_data_percent": 99.9996053979197
   }
+ },
+ {
+  "timestamp": "2026-11-29T01:12:07Z",
+  "commit_sha": "e12e929ffa7e3d4fd90820e6e1c79b814284b3ef",
+  "commit_message": "r4/rel: replace 35 pad-bit __rlwinm calls with PAD_BIT across 4 REL TUs (intrinsics 613->578)",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.9996053979197,
+   "complete_data_percent": 99.9996053979197
+  }
  }
 ]
