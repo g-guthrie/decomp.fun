@@ -3059,5 +3059,19 @@
    "matched_data_percent": 43.44584491336182,
    "complete_data_percent": 43.44584491336182
   }
+ },
+ {
+  "timestamp": "2026-11-29T04:29:42Z",
+  "commit_sha": "bfa7a70f56e54385c9038a20026b3023a538e0e4",
+  "commit_message": "HelpDudeLipSync: Decompile the unit (#923)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 76.02899,
+   "matched_code_percent": 62.400953715049724,
+   "complete_code_percent": 33.66047197427293,
+   "matched_data_percent": 43.56068592736259,
+   "complete_data_percent": 43.56068592736259
+  }
  }
 ]

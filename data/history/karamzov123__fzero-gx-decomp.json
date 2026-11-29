@@ -4391,5 +4391,19 @@
    "matched_data_percent": 99.99952647787734,
    "complete_data_percent": 99.99952647787734
   }
+ },
+ {
+  "timestamp": "2026-11-29T04:47:05Z",
+  "commit_sha": "b2a9a511e7e7174dde83c24b1ed74ffa9022d839",
+  "commit_message": "r3/dol: replace MFCI offset scaffolding with named storage",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647787734,
+   "complete_data_percent": 99.99952647787734
+  }
  }
 ]
