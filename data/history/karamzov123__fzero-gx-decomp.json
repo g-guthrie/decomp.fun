@@ -4349,5 +4349,19 @@
    "matched_data_percent": 99.9996053979197,
    "complete_data_percent": 99.9996053979197
   }
+ },
+ {
+  "timestamp": "2026-11-29T02:11:12Z",
+  "commit_sha": "918fbbb3b0ab49e98b27bd675944fb6076622236",
+  "commit_message": "r6/rel: prune 8 redundant optimizer pragma setters and 2 stale device markers across 6 REL TUs (pragma_setters 611->603, devices 535->533)",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.9996053979197,
+   "complete_data_percent": 99.9996053979197
+  }
  }
 ]
