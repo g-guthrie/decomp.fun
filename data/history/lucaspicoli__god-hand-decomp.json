@@ -808,5 +808,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T03:02:59Z",
+  "commit_sha": "0d5b8bdd055f2b1c4cc5810011a5e49817dccfc6",
+  "commit_message": "checks: prove the published progress figures",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 59.05582,
+   "matched_code_percent": 59.05581880746883,
+   "complete_code_percent": 58.449822304958545,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]

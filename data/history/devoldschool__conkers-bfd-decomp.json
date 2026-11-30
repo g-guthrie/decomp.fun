@@ -971,5 +971,19 @@
    "matched_data_percent": 97.16340528772255,
    "complete_data_percent": 97.16340528772255
   }
+ },
+ {
+  "timestamp": "2026-11-30T02:48:10Z",
+  "commit_sha": "0b3e45f8b0f07986fb2a2ad6035f58658c973dcd",
+  "commit_message": "Merge pull request #283 from DevOldSchool/claude/game-data-link-only",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 63.23642,
+   "matched_code_percent": 62.81433521729684,
+   "complete_code_percent": 24.931710774205726,
+   "matched_data_percent": 97.16340528772255,
+   "complete_data_percent": 97.16340528772255
+  }
  }
 ]
