@@ -3143,5 +3143,19 @@
    "matched_data_percent": 43.676817953410094,
    "complete_data_percent": 43.676817953410094
   }
+ },
+ {
+  "timestamp": "2026-11-30T19:45:09Z",
+  "commit_sha": "3ae8ec13638002a730f9eb3c22419480558d0aff",
+  "commit_message": "HelpProfile: Set to Matching in every version (#916)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 76.72343,
+   "matched_code_percent": 63.09852843444412,
+   "complete_code_percent": 34.295262508307225,
+   "matched_data_percent": 43.69013847219193,
+   "complete_data_percent": 43.69013847219193
+  }
  }
 ]
