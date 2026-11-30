@@ -626,5 +626,19 @@
    "matched_data_percent": 56.817259320303556,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T04:46:17Z",
+  "commit_sha": "de95d9e8edfd2ce03360c72a4006ab23410ed339",
+  "commit_message": "Match RONINBSS_Pursue + improve 4 fuzzy matched",
+  "source": "report",
+  "version": "SLUS-00708",
+  "measures": {
+   "fuzzy_match_percent": 99.91162,
+   "matched_code_percent": 97.10693696951648,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 56.817259320303556,
+   "complete_data_percent": 0.0
+  }
  }
 ]
