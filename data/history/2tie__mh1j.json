@@ -352,5 +352,19 @@
    "matched_data_percent": 0.0,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T01:12:15Z",
+  "commit_sha": "bdca8226736a4deb1a909aebaf0ff7c0aa1e08bc",
+  "commit_message": "flpl2fcurve: matched plFCVFcurveInterpolateHermite (what a mouthful)",
+  "source": "report",
+  "version": "SLPM_654.95",
+  "measures": {
+   "fuzzy_match_percent": 1.3924233824131955,
+   "matched_code_percent": 1.3924233824131955,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 0.0,
+   "complete_data_percent": 0.0
+  }
  }
 ]
