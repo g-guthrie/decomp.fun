@@ -4475,5 +4475,19 @@
    "matched_data_percent": 99.99952647825104,
    "complete_data_percent": 99.99952647825104
   }
+ },
+ {
+  "timestamp": "2026-11-30T00:34:02Z",
+  "commit_sha": "b6b14b3ba19e5b602b9a091f994163f8dd579150",
+  "commit_message": "r2/dol: let DSP task own its diagnostic strings",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647825104,
+   "complete_data_percent": 99.99952647825104
+  }
  }
 ]
