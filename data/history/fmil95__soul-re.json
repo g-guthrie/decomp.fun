@@ -640,5 +640,19 @@
    "matched_data_percent": 56.817259320303556,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T10:17:50Z",
+  "commit_sha": "c194b655e5bc233dba3ed7949411a3c12a12acb9",
+  "commit_message": "Match FONT_DrawChar2D and ALUKA_Pursue",
+  "source": "report",
+  "version": "SLUS-00708",
+  "measures": {
+   "fuzzy_match_percent": 99.91301,
+   "matched_code_percent": 97.28828522197877,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 56.817259320303556,
+   "complete_data_percent": 0.0
+  }
  }
 ]
