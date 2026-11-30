@@ -864,5 +864,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T13:56:38Z",
+  "commit_sha": "88174cc341ae4230b1881639c42448568d908114",
+  "commit_message": "docs: say the progress badges count the boot ELF, not the overlays",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 59.047638,
+   "matched_code_percent": 59.04763919444914,
+   "complete_code_percent": 58.44164269193885,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]
