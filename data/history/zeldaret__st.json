@@ -555,5 +555,19 @@
    "matched_data_percent": 34.50167319457626,
    "complete_data_percent": 7.325072074360242
   }
+ },
+ {
+  "timestamp": "2026-11-30T17:31:38Z",
+  "commit_sha": "6425e0d81456f07f65e1cb92140f72cb4231711f",
+  "commit_message": "Fix configuration issues (#208)",
+  "source": "report",
+  "version": "eur",
+  "measures": {
+   "fuzzy_match_percent": 16.550056,
+   "matched_code_percent": 12.443567243430694,
+   "complete_code_percent": 6.566276852836451,
+   "matched_data_percent": 34.50167319457626,
+   "complete_data_percent": 7.325072074360242
+  }
  }
 ]
