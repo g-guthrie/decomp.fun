@@ -578,5 +578,19 @@
    "matched_data_percent": 99.99433139715117,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T12:22:32Z",
+  "commit_sha": "eb9f1b6f0999218989c5ff0f5bf32d7b47ba8359",
+  "commit_message": "add win32 files (#457)",
+  "source": "report",
+  "version": "jp",
+  "measures": {
+   "fuzzy_match_percent": 99.67771,
+   "matched_code_percent": 99.67771251246815,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 99.99433139715117,
+   "complete_data_percent": 0.0
+  }
  }
 ]
