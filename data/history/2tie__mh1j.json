@@ -366,5 +366,19 @@
    "matched_data_percent": 0.0,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T01:57:12Z",
+  "commit_sha": "6ec4fa9aed8154c44a1c794b7f53335aaf139810",
+  "commit_message": "flps2fcurve: matched the other interpolator and initial funcs",
+  "source": "report",
+  "version": "SLPM_654.95",
+  "measures": {
+   "fuzzy_match_percent": 1.3996686429679666,
+   "matched_code_percent": 1.3996686429679666,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 0.0,
+   "complete_data_percent": 0.0
+  }
  }
 ]
