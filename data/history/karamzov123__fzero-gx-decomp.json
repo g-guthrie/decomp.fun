@@ -4517,5 +4517,19 @@
    "matched_data_percent": 99.99952647825104,
    "complete_data_percent": 99.99952647825104
   }
+ },
+ {
+  "timestamp": "2026-11-30T21:10:35Z",
+  "commit_sha": "a38eb28a78ed0ed5b91e44a084f5847cf857a15d",
+  "commit_message": "r1/r2/dol: game entry, boot picture, disc messages and avfile own their data",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647825104,
+   "complete_data_percent": 99.99952647825104
+  }
  }
 ]
