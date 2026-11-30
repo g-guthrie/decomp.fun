@@ -850,5 +850,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-30T07:15:33Z",
+  "commit_sha": "d1d39db1c8a32694ed972840378ead078e2d49a0",
+  "commit_message": "cleanup: declare clobbers, surface errors, write the link map whole",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 59.047638,
+   "matched_code_percent": 59.04763919444914,
+   "complete_code_percent": 58.44164269193885,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]
