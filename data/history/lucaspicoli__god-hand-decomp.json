@@ -920,5 +920,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-01T14:29:27Z",
+  "commit_sha": "d36f72e260a8040cfe5f26e1ddbf021e30f05781",
+  "commit_message": "progress: regenerate the decomp.dev part-unit manifest",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 61.04939,
+   "matched_code_percent": 61.049387939301624,
+   "complete_code_percent": 60.44339143679134,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]
