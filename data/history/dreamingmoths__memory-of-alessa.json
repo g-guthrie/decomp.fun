@@ -2237,5 +2237,19 @@
    "matched_data_percent": 11.458802125724135,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-01T09:30:03Z",
+  "commit_sha": "3a3c7b8aa4c1c8ef164b0cd0e1e41d88ba029a38",
+  "commit_message": "sh2: match `enSCUCtrlAmbush`",
+  "source": "report",
+  "version": "SLUS_206.22",
+  "measures": {
+   "fuzzy_match_percent": 8.195388,
+   "matched_code_percent": 7.15887847078044,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 11.458802125724135,
+   "complete_data_percent": 0.0
+  }
  }
 ]
