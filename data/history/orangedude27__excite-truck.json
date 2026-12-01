@@ -6401,5 +6401,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-01T18:08:54Z",
+  "commit_sha": "dfb7165e5b69c46124e3b572f72c50a0ec086776",
+  "commit_message": "Tidy shutdownPopups (still matches)",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13504,
+   "matched_code_percent": 50.610379000182284,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

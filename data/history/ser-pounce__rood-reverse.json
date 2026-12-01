@@ -1237,5 +1237,19 @@
    "matched_data_percent": 70.52059454263107,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-12-01T17:44:40Z",
+  "commit_sha": "acd29d94680b3c1aa86ec58a5c95747e7830a21a",
+  "commit_message": "Decomp SPRINTF",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 96.78487,
+   "matched_code_percent": 96.78486302769852,
+   "complete_code_percent": 75.04632750037585,
+   "matched_data_percent": 70.58714782222879,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]

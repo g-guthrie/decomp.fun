@@ -331,8 +331,8 @@
   "challengers": {
    "thegh0stship/battletanx": {
     "since": "2026-11-29T20:23:05+00:00",
-    "runs": 45,
-    "ahead": 45,
+    "runs": 46,
+    "ahead": 46,
     "misses": 0
    }
   },
@@ -539,6 +539,12 @@
  "nds:the-world-ends-with-you": {
   "leader": "yotona/twewy",
   "since": "2026-10-18T22:55:17+00:00",
+  "challengers": {},
+  "history": []
+ },
+ "nds:warioware-d-i-y": {
+  "leader": "jwfeniello/warioware-d.i.y.-decomp",
+  "since": "2026-12-01T18:34:51+00:00",
   "challengers": {},
   "history": []
  },
