@@ -40,5 +40,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-01T18:55:09Z",
+  "commit_sha": "63bf3a2e1468a47ede67b911deb71e48c86e13aa",
+  "commit_message": "Match additional USA SDK and middleware functions and refresh progress",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 48.512367,
+   "matched_code_percent": 48.51236766845617,
+   "complete_code_percent": 48.51236766845617,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
