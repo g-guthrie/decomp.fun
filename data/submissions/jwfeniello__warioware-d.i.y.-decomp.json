@@ -1,0 +1,33 @@
+{
+ "repo": "jwfeniello/Warioware-D.I.Y.-decomp",
+ "by": "jwfeniello",
+ "submitted_at": "2026-12-01T17:36:13+00:00",
+ "status": "listed",
+ "reasons": [],
+ "repo_meta": {
+  "id": 1479536885,
+  "created_at": "2026-12-01T15:54:05Z",
+  "fork": false,
+  "parent": null
+ },
+ "source_proof": 1.0,
+ "game": {
+  "platform": "nds",
+  "key": "warioware-d-i-y",
+  "title": "WarioWare - D.I.Y.",
+  "by": "code",
+  "builds": [
+   "UORE"
+  ]
+ },
+ "project": {
+  "id": "jwfeniello__warioware-d.i.y.-decomp",
+  "owner": "jwfeniello",
+  "repo": "Warioware-D.I.Y.-decomp",
+  "name": "WarioWare - D.I.Y.",
+  "submitted": true,
+  "platform": "nds",
+  "version": "UORE"
+ },
+ "listed_at": "2026-12-01T17:36:13+00:00"
+}

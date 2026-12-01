@@ -1,0 +1,16 @@
+[
+ {
+  "timestamp": "2026-12-01T17:27:27Z",
+  "commit_sha": "b550ae109dfc0e37407965aa876ef62d55fdde67",
+  "commit_message": "Publish USA objdiff progress from the default branch",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 24.574875,
+   "matched_code_percent": 24.574874225167736,
+   "complete_code_percent": 24.574874225167736,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
+ }
+]
