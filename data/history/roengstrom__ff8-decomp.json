@@ -900,5 +900,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-01T06:17:46Z",
+  "commit_sha": "590bbbf5ec44aa1ca6a426d1e6614d11e41f143f",
+  "commit_message": "Merge pull request #240 from roengstrom/menusav-decomps",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 76.20721,
+   "matched_code_percent": 76.20720974824621,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]

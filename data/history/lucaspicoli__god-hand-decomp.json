@@ -892,5 +892,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-01T06:12:49Z",
+  "commit_sha": "390766c8182cf8dbbd539f9168f88dec98da37e6",
+  "commit_message": "match: +1 functions (func_0021A538: external-rodata jumptable class, sn, via extern_jtbl)",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 59.842754,
+   "matched_code_percent": 59.84275399108704,
+   "complete_code_percent": 59.23675748857675,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]

@@ -4545,5 +4545,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-01T06:36:22Z",
+  "commit_sha": "4d45d5d9981399064858473f3f0e8f4106b11c82",
+  "commit_message": "r1/r2/sofdec: one compiler profile; nine Sofdec files build whole",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
