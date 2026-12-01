@@ -1,0 +1,36 @@
+{
+ "repo": "sholdee/conker-decomp",
+ "by": "sholdee",
+ "submitted_at": "2026-12-01T17:30:11+00:00",
+ "status": "listed",
+ "reasons": [
+  "Accepted as a challenger: devoldschool/conkers-bfd-decomp currently holds Conker's Bad Fur Day. This repository takes the slot once it leads by 1% more code decompiled for 7 days (ahead on at least 90% of the checks in that time) (and has been listed for at least 30 days)."
+ ],
+ "repo_meta": {
+  "id": 1472103217,
+  "created_at": "2026-11-25T17:11:41Z",
+  "fork": false,
+  "parent": null
+ },
+ "source_proof": 1.0,
+ "game": {
+  "platform": "n64",
+  "key": "conker-s-bad-fur-day",
+  "title": "Conker's Bad Fur Day",
+  "by": "sha1",
+  "builds": [
+   "4cbadd3c4e0729dec46af64ad018050eada4f47a",
+   "ee7bc6656fd1e1d9ffb3d19add759f28b88df710"
+  ]
+ },
+ "project": {
+  "id": "sholdee__conker-decomp",
+  "owner": "sholdee",
+  "repo": "conker-decomp",
+  "name": "Conker's Bad Fur Day",
+  "submitted": true,
+  "platform": "n64",
+  "version": "eu"
+ },
+ "listed_at": "2026-12-01T17:30:11+00:00"
+}

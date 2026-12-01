@@ -1,0 +1,16 @@
+[
+ {
+  "timestamp": "2026-12-01T17:14:49Z",
+  "commit_sha": "ec1b8b5ac0d64b87278e0f076007863cfa6f6dbb",
+  "commit_message": "Merge pull request #193 from sholdee/objdiff-report",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 96.4401053681187,
+   "complete_data_percent": 96.4401053681187
+  }
+ }
+]
