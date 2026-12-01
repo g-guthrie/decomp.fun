@@ -6373,5 +6373,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-01T15:40:23Z",
+  "commit_sha": "48a6a96d5498629c3bbfdbc8423094ba56dec562",
+  "commit_message": "Match FileDisk::read (fn_802E4440) in src/game/filecd.c",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.10128,
+   "matched_code_percent": 50.58834791799717,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
