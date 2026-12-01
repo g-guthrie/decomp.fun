@@ -268,5 +268,19 @@
    "matched_data_percent": 89.81378135463784,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-01T04:53:42Z",
+  "commit_sha": "305323c9bc9febba190ad02559e94a4d7bfa9e65",
+  "commit_message": "Extract 080D9094 data",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 97.59508034022082,
+   "complete_data_percent": 0.0
+  }
  }
 ]
