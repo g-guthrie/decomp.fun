@@ -220,5 +220,19 @@
    "matched_data_percent": 1.0385214936733749,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-01T11:54:38Z",
+  "commit_sha": "3cbe2f07f6929ac659d828f82884387f97e310ad",
+  "commit_message": "Merge pull request #90 from ThatMazes/decomp/map_object",
+  "source": "report",
+  "version": "YFEE01",
+  "measures": {
+   "fuzzy_match_percent": 17.173971,
+   "matched_code_percent": 10.939504676287639,
+   "complete_code_percent": 0.341099126680057,
+   "matched_data_percent": 1.0388725827516958,
+   "complete_data_percent": 0.0
+  }
  }
 ]
