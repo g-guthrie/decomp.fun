@@ -82,5 +82,19 @@
    "matched_data_percent": 99.77520131799776,
    "complete_data_percent": 99.77520131799776
   }
+ },
+ {
+  "timestamp": "2026-12-01T22:37:32Z",
+  "commit_sha": "40618e764f2c2c6628a837bcd2c5f3682a84f7fb",
+  "commit_message": "Merge pull request #210 from sholdee/objdiff-config-hardening",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

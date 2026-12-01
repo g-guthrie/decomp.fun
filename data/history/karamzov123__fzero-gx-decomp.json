@@ -4573,5 +4573,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-01T23:00:32Z",
+  "commit_sha": "bacb4f84da46aecbad9a8d4f6b55c17f13d373b2",
+  "commit_message": "r1/r2/sofdec: sfd_buf, sfd_con and sfd_mps build whole",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

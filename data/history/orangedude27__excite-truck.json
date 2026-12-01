@@ -6457,5 +6457,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-01T23:16:57Z",
+  "commit_sha": "33d83c0d6e983037c9ac79fae65f949f7695ef76",
+  "commit_message": "Remove #pragma optimize_for_size off after fn_801916F4",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.137856,
+   "matched_code_percent": 50.64696633309684,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

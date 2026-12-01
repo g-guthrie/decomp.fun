@@ -231,5 +231,19 @@
    "matched_data_percent": 0.05207821558416036,
    "complete_data_percent": 1.1643902918345288
   }
+ },
+ {
+  "timestamp": "2026-12-01T22:16:44Z",
+  "commit_sha": "c93a5ceab178db43ecfeae7b4f3438cc45e54127",
+  "commit_message": "i'm so sick of y'all",
+  "source": "report",
+  "version": "RK5E01",
+  "measures": {
+   "fuzzy_match_percent": 2.9106526,
+   "matched_code_percent": 2.225629156258018,
+   "complete_code_percent": 0.9560458446305005,
+   "matched_data_percent": 1.1643902918345288,
+   "complete_data_percent": 1.1643902918345288
+  }
  }
 ]
