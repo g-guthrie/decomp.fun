@@ -4559,5 +4559,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-01T14:06:37Z",
+  "commit_sha": "b89234c097b08a73b949817cc45aa062b70b99a2",
+  "commit_message": "r1/r2/sofdec: the SFD core is deferred-inline; 11 files build whole",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
