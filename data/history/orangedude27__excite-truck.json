@@ -6303,5 +6303,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-01T11:07:46Z",
+  "commit_sha": "092b857497d16c4b3c46666bae2e6f75d686b4d8",
+  "commit_message": "Remove stray unregistered CharWriter::SetFontSize block that breaks the build (references undeclared names; no registered function exists).",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.07356,
+   "matched_code_percent": 50.568152759327475,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
