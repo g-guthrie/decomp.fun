@@ -145,5 +145,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-01T07:22:01Z",
+  "commit_sha": "3db84ecfd7608f650adda32d9ffe884e8f4590a4",
+  "commit_message": "Add badges to README for code and functions metrics",
+  "source": "report",
+  "version": "slus_004.25",
+  "measures": {
+   "fuzzy_match_percent": 39.220287,
+   "matched_code_percent": 39.22028647119573,
+   "complete_code_percent": 0.9676260607965516,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
