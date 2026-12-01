@@ -68,5 +68,19 @@
    "matched_data_percent": 99.77520131799776,
    "complete_data_percent": 99.77520131799776
   }
+ },
+ {
+  "timestamp": "2026-12-01T21:38:59Z",
+  "commit_sha": "dab1c49ad09b06331412d5752ec80c02dd877886",
+  "commit_message": "Merge pull request #208 from sholdee/debug-pilot-matches",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77520131799776,
+   "complete_data_percent": 99.77520131799776
+  }
  }
 ]
