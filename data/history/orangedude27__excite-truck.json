@@ -6289,5 +6289,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-01T09:38:49Z",
+  "commit_sha": "2f97587a1a0722fdcd00e903fa4ff2c00c45735d",
+  "commit_message": "Restore lbl_8055A48C",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.10443,
+   "matched_code_percent": 50.568152759327475,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
