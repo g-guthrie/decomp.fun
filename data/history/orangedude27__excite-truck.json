@@ -6443,5 +6443,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-01T21:01:49Z",
+  "commit_sha": "6b4a61b67b5ec5bd0123c605e67afb2245570978",
+  "commit_message": "Remove invalid #pragma scheduling invalid_target above fn_802BE7F8",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13624,
+   "matched_code_percent": 50.634114868488865,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

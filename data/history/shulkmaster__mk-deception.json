@@ -299,5 +299,19 @@
    "matched_data_percent": 99.49129928148224,
    "complete_data_percent": 93.46557205067997
   }
+ },
+ {
+  "timestamp": "2026-12-01T21:13:50Z",
+  "commit_sha": "4abfb68dc5aa9c82db41c6bb24e6e3a2020e4ebd",
+  "commit_message": "Sdk batch2 (#135)",
+  "source": "report",
+  "version": "GQNE5D",
+  "measures": {
+   "fuzzy_match_percent": 89.93571,
+   "matched_code_percent": 89.65523134217503,
+   "complete_code_percent": 82.09482419782493,
+   "matched_data_percent": 99.49129928148224,
+   "complete_data_percent": 93.46557205067997
+  }
  }
 ]
