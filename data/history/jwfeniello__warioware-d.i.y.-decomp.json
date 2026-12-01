@@ -12,5 +12,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-01T17:37:30Z",
+  "commit_sha": "2525eea04cc0c30b4bf32ac31f45ed31ccbc3536",
+  "commit_message": "Explain what each USA progress figure counts",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 24.574875,
+   "matched_code_percent": 24.574874225167736,
+   "complete_code_percent": 24.574874225167736,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
