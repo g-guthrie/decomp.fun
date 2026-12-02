@@ -4699,5 +4699,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T15:57:00Z",
+  "commit_sha": "ee8182de5c7738bbdf838b500a467bc4b9c37873",
+  "commit_message": "Record the bg_aur.c closure in the USA completion audit",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

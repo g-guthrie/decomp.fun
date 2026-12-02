@@ -236,5 +236,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T16:22:57Z",
+  "commit_sha": "0f3c68c5786c8816f78b8bb32559bd919f441329",
+  "commit_message": "Merge pull request #293 from sholdee/closeout-h4",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

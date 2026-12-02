@@ -236,5 +236,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T16:27:38Z",
+  "commit_sha": "feb12614c0b432e014b14188e81e61a90fec9d74",
+  "commit_message": "Match script object selection, panel movement and touch variables at 55.35%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 55.352875,
+   "matched_code_percent": 55.35287651488544,
+   "complete_code_percent": 55.35287651488544,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
