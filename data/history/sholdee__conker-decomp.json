@@ -152,5 +152,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T04:26:41Z",
+  "commit_sha": "9fa81bfb2de76ffb696f8aa95290a19b709588a8",
+  "commit_message": "Merge pull request #250 from sholdee/closeout-a1",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

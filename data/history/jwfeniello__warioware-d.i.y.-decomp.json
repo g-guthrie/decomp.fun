@@ -54,5 +54,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T04:24:06Z",
+  "commit_sha": "75c3611ba8aa26d6aa4533d064e659aa0a962795",
+  "commit_message": "Match 48.64% of USA ARM9 function bytes",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 48.643,
+   "matched_code_percent": 48.643000168764054,
+   "complete_code_percent": 48.643000168764054,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
