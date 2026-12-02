@@ -6513,5 +6513,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T04:41:28Z",
+  "commit_sha": "497c40631b716d72736384f6ea44bb787fe50d29",
+  "commit_message": "Revert unused extern",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13089,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

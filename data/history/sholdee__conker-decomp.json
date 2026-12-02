@@ -166,5 +166,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T05:23:35Z",
+  "commit_sha": "8427a3f98c6b7a19aca6bbf1bdcd70a7769b8ac7",
+  "commit_message": "Merge pull request #276 from sholdee/a0-levelchange",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]
