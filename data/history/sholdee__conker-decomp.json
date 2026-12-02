@@ -124,5 +124,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T02:31:45Z",
+  "commit_sha": "7df9459368baef1281848c65937ba8bc31d1b6a8",
+  "commit_message": "Merge pull request #229 from sholdee/gate-ects-split-only",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

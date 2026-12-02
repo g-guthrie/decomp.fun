@@ -4601,5 +4601,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T01:45:34Z",
+  "commit_sha": "126b10fe05ca8afa0ae4ab77b6ee783993b77aad",
+  "commit_message": "Collapse main_rel camera.c into one TU and resolve alloc.c/alloc_b.c boundary",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
