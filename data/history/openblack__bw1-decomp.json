@@ -3157,5 +3157,19 @@
    "matched_data_percent": 43.69013847219193,
    "complete_data_percent": 43.69013847219193
   }
+ },
+ {
+  "timestamp": "2026-12-02T19:42:23Z",
+  "commit_sha": "255ae1ed463afd63a1f36d3faa27ec11ee64746d",
+  "commit_message": "VillagerCivic: Partial match (#938)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 76.846954,
+   "matched_code_percent": 63.22000456851895,
+   "complete_code_percent": 34.29541228415125,
+   "matched_data_percent": 43.69013847219193,
+   "complete_data_percent": 43.69013847219193
+  }
  }
 ]

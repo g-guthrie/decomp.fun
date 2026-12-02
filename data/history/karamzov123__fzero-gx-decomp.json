@@ -4727,5 +4727,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T20:22:51Z",
+  "commit_sha": "3f98693c11a8c69d66a80a93523c5f4fdc68be54",
+  "commit_message": "rels: direct TU builds for 5 RELs and profile.rel 2-TU boundary",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

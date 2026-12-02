@@ -306,5 +306,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T20:25:32Z",
+  "commit_sha": "961172d766e3c87052003a6cd3a861444f11aad8",
+  "commit_message": "Match channel entry handling and widget hit tests at 58.05%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 58.045437,
+   "matched_code_percent": 58.04543858128726,
+   "complete_code_percent": 58.04543858128726,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

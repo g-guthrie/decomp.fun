@@ -419,5 +419,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-02T18:00:14Z",
+  "commit_sha": "f61bcf74bcaef457fc581ad924f445c5dfcc8a5b",
+  "commit_message": "Clarify native menu asset identities and renderer semantics",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 0.0
+  }
  }
 ]

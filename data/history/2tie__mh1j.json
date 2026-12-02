@@ -394,5 +394,19 @@
    "matched_data_percent": 0.0,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-02T20:11:30Z",
+  "commit_sha": "e0d34a0520751a4cce45eadb18de5c266782d16b",
+  "commit_message": "matched and migrated flps2fcurve!",
+  "source": "report",
+  "version": "SLPM_654.95",
+  "measures": {
+   "fuzzy_match_percent": 1.4816374132712085,
+   "matched_code_percent": 1.4816374132712085,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 0.0,
+   "complete_data_percent": 0.0
+  }
  }
 ]
