@@ -320,5 +320,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T23:18:05Z",
+  "commit_sha": "d97877f713db0c0eddc7dc9d2a5ee3e5116e2765",
+  "commit_message": "Merge pull request #363 from sholdee/ci-debug-report",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

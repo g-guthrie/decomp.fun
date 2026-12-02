@@ -348,5 +348,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T23:27:00Z",
+  "commit_sha": "e7f70dd56fe6ea4eccdd84e3ebde28d1157d0ea5",
+  "commit_message": "Match transfer query callbacks and slot action selection",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 60.810432,
+   "matched_code_percent": 60.81043235526202,
+   "complete_code_percent": 60.81043235526202,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
