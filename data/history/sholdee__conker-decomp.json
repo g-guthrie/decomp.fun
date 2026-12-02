@@ -250,5 +250,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T16:59:09Z",
+  "commit_sha": "6fbc8b0bfd6d1f7d922d45331f1dd8a2bc8193b5",
+  "commit_message": "Merge pull request #342 from sholdee/raise-for-307",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

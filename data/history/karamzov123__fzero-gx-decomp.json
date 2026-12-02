@@ -4713,5 +4713,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T17:12:36Z",
+  "commit_sha": "89c301f72fda46309d9c7eba16071f6d26d2ba66",
+  "commit_message": "Split the spline.c map into three TUs by pool base and data evidence",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

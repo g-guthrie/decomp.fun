@@ -6611,5 +6611,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T16:54:07Z",
+  "commit_sha": "d77826428da23f86eb3cb5bc56902d7faadd9fec",
+  "commit_message": "Add missing types.h include; auto units in this project rely on it for s32/u8/f32/etc.",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13806,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
