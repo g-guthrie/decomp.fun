@@ -4755,5 +4755,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T23:01:42Z",
+  "commit_sha": "5db1bc23becd2cef58c26839c4b76942e3734e70",
+  "commit_message": "Build main_rel bitmap.c as a direct TU in USA and Japan; record PAL's source differences",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
