@@ -4587,5 +4587,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T00:48:20Z",
+  "commit_sha": "e8d94533ee2d6a0c08947b20ee1c0059e869d0fa",
+  "commit_message": "r1/r2/main_rel: motasglist_b builds whole and realigns load.c boundary",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

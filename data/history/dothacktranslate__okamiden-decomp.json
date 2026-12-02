@@ -470,5 +470,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-01T23:34:24Z",
+  "commit_sha": "fb70a8234a89547311864c9fbffef80ce667f269",
+  "commit_message": "arm9: corpus marathon V22 improves 17 fuzzy and 40 exact functions",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 53.621263905798926,
+   "matched_code_percent": 4.848035581912527,
+   "complete_code_percent": 4.848035581912527,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

@@ -6471,5 +6471,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T00:13:57Z",
+  "commit_sha": "edf8cf1057400da0a818253faf6261e75d127172",
+  "commit_message": "fn_8017960C returns non-void; change extern to unsigned char*",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.1415,
+   "matched_code_percent": 50.64696633309684,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
