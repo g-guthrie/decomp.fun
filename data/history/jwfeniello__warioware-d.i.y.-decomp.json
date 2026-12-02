@@ -292,5 +292,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T19:33:02Z",
+  "commit_sha": "ed48bedbc835d8c8a3c105a8d266806e14dcb569",
+  "commit_message": "Match per-frame DMA transfers and sprite image uploads at 57.88%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 57.88251,
+   "matched_code_percent": 57.882512851154665,
+   "complete_code_percent": 57.882512851154665,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
