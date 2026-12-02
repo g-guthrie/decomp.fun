@@ -110,5 +110,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T01:28:12Z",
+  "commit_sha": "b5836db87c5bc99340f2d47c58bc3d15212a90fa",
+  "commit_message": "Merge pull request #211 from sholdee/debug-list-lint",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]
