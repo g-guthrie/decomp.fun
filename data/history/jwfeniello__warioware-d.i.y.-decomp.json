@@ -278,5 +278,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T19:24:12Z",
+  "commit_sha": "2e95ea6927c359e2494d5ec7ed50c07b8abfb98b",
+  "commit_message": "Match scene creation, save initialization and unlock progression at 57.86%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 57.855877,
+   "matched_code_percent": 57.85587549773993,
+   "complete_code_percent": 57.85587549773993,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
