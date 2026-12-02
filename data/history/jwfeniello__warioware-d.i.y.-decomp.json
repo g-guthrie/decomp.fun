@@ -138,5 +138,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T10:08:12Z",
+  "commit_sha": "a094b4831b1cdaa8ffb2f7176f913c448233f3de",
+  "commit_message": "Match graphics editor controls and round setup at 51.13%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 51.127388,
+   "matched_code_percent": 51.12738949375345,
+   "complete_code_percent": 51.12738949375345,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

@@ -245,5 +245,19 @@
    "matched_data_percent": 1.1643902918345288,
    "complete_data_percent": 1.1643902918345288
   }
+ },
+ {
+  "timestamp": "2026-12-02T09:44:06Z",
+  "commit_sha": "3df4a18da6cb90eb1eccccbd96aa7a66253672d5",
+  "commit_message": "why did nobody tell me i misspelled it",
+  "source": "report",
+  "version": "RK5E01",
+  "measures": {
+   "fuzzy_match_percent": 2.9106526,
+   "matched_code_percent": 2.225629156258018,
+   "complete_code_percent": 0.9560458446305005,
+   "matched_data_percent": 1.1643902918345288,
+   "complete_data_percent": 1.1643902918345288
+  }
  }
 ]

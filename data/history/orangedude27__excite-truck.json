@@ -6555,5 +6555,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T09:39:08Z",
+  "commit_sha": "edc7e58629c9deef71ce037577a1fb01b8adf49c",
+  "commit_message": "Add forward declaration for fn_800AA924 (8-arg callee used by fn_800A95B4)",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.1345,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

@@ -4657,5 +4657,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T10:12:12Z",
+  "commit_sha": "f53ad4b77ab866df93322c0d4c168cb3d2a6124b",
+  "commit_message": "Collapse main_rel _prolog.c and mode.c into direct TUs owning their data",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
