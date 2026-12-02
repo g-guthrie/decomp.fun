@@ -4741,5 +4741,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T22:01:57Z",
+  "commit_sha": "14e8c84b3b533d96d7925dbbb5adcc2d479ef887",
+  "commit_message": "src: drop 70 private long s32/u32 typedefs, use types.h",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
