@@ -320,5 +320,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T21:19:38Z",
+  "commit_sha": "8b56669e98f609f32a5608a00ce8f5d80f52073d",
+  "commit_message": "Match scene callback prompt at 58.54%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 58.53604,
+   "matched_code_percent": 58.53604024794632,
+   "complete_code_percent": 58.53604024794632,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
