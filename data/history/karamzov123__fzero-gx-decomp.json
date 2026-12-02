@@ -4615,5 +4615,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T07:29:57Z",
+  "commit_sha": "33ebbedbab4d020dd43e621cea0ed68c9b452b5c",
+  "commit_message": "r1/main_rel: camera_b/camera_c/live_camera .data boundaries from retail references",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

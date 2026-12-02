@@ -96,5 +96,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T07:32:16Z",
+  "commit_sha": "91eb5e9415a0a46fe16035a1c7c7dbfca3d54a42",
+  "commit_message": "Match HTTP request creation at 50.32%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 50.32024,
+   "matched_code_percent": 50.32024119576174,
+   "complete_code_percent": 50.32024119576174,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
