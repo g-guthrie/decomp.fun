@@ -152,5 +152,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T11:25:48Z",
+  "commit_sha": "08c7010b642f98cc705ff4328fff6b8dfdcb8f51",
+  "commit_message": "Match editor controls and scrolling scene animations at 52.41%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 52.412914,
+   "matched_code_percent": 52.41291546745362,
+   "complete_code_percent": 52.41291546745362,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

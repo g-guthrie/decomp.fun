@@ -1750,5 +1750,19 @@
    "matched_data_percent": 93.2840983803689,
    "complete_data_percent": 23.10055268290931
   }
+ },
+ {
+  "timestamp": "2026-12-02T11:18:01Z",
+  "commit_sha": "af0dd1dc094dc8b78367a4223ff1c3e089ef2125",
+  "commit_message": "Fix BGM IDs and add enums for seq cpu sync",
+  "source": "report",
+  "version": "GMSJ01",
+  "measures": {
+   "fuzzy_match_percent": 98.826164,
+   "matched_code_percent": 53.150674858109326,
+   "complete_code_percent": 19.294903077584728,
+   "matched_data_percent": 93.2840983803689,
+   "complete_data_percent": 23.10055268290931
+  }
  }
 ]
