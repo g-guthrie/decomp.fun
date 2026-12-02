@@ -6527,5 +6527,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T07:58:35Z",
+  "commit_sha": "b09dc9fedff96b74d14147f99a83ae11ef6b6974",
+  "commit_message": "Restore best-known do/while tail",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13397,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

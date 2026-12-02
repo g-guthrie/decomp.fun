@@ -4629,5 +4629,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T08:14:48Z",
+  "commit_sha": "1d89ecb71ea6fff89e80acd8f608efc7a5ce6b09",
+  "commit_message": "r1/main_rel: get_line builds whole and owns its .rodata, .data and .bss",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

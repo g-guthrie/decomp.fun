@@ -110,5 +110,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T08:33:19Z",
+  "commit_sha": "c9c5adda045f492187ec28342f6faa24fcbb72bc",
+  "commit_message": "Match three gameplay resource selection functions at 50.57%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 50.57494,
+   "matched_code_percent": 50.57493808183688,
+   "complete_code_percent": 50.57493808183688,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
