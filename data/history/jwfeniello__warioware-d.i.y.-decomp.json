@@ -194,5 +194,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T13:14:59Z",
+  "commit_sha": "86f3bef0d2596aad656edf22769835a28ef11091",
+  "commit_message": "Match graphics cursor and selection prompts at 53.29%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 53.290123,
+   "matched_code_percent": 53.29012365387861,
+   "complete_code_percent": 53.29012365387861,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
