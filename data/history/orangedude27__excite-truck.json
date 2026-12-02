@@ -6583,5 +6583,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T14:55:14Z",
+  "commit_sha": "23d3223aa5597aa8d5de06d98472785148825914",
+  "commit_message": "Fix volatile struct assignment (compile error) so the unit builds; keeps everything else identical.",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13697,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

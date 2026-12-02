@@ -222,5 +222,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T15:17:24Z",
+  "commit_sha": "e91a88270bb334d65872cec8ae867fbf9bca2fbf",
+  "commit_message": "Recover prompt setup and sprite text drawing at 54.50%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 54.499023,
+   "matched_code_percent": 54.49902162460488,
+   "complete_code_percent": 54.49902162460488,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

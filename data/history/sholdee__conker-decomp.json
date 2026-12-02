@@ -222,5 +222,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-02T15:20:30Z",
+  "commit_sha": "1516742dca463aa5b79bf3a93bd9beb05e441531",
+  "commit_message": "Merge pull request #294 from sholdee/closeout-a4-fakes",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]
