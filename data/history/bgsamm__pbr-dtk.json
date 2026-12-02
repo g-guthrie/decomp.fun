@@ -347,5 +347,19 @@
    "matched_data_percent": 4.968532998283618,
    "complete_data_percent": 4.6433659675602215
   }
+ },
+ {
+  "timestamp": "2026-12-02T12:08:14Z",
+  "commit_sha": "3b95d5f9c31c40f31ce45224e65427100f0fc1c9",
+  "commit_message": "unsorted: match fn_8020D130 and use GSquat for game-side quaternions (#56)",
+  "source": "report",
+  "version": "RPBP01",
+  "measures": {
+   "fuzzy_match_percent": 26.423695,
+   "matched_code_percent": 24.02468085947929,
+   "complete_code_percent": 3.39994660390978,
+   "matched_data_percent": 4.968532998283618,
+   "complete_data_percent": 4.6433659675602215
+  }
  }
 ]

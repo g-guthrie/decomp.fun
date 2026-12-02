@@ -180,5 +180,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T12:32:49Z",
+  "commit_sha": "0a12da7bdcd8615e23734456cce744237c4e7310",
+  "commit_message": "Match graphics selection previews and shared control routines at 52.84%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 52.842216,
+   "matched_code_percent": 52.84221473173357,
+   "complete_code_percent": 52.84221473173357,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
