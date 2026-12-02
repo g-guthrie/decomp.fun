@@ -124,5 +124,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T09:30:46Z",
+  "commit_sha": "762cb89523e89f5e472bb3deeb39943f94f954ea",
+  "commit_message": "Match timed round completion and score display at 50.89%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 50.886375,
+   "matched_code_percent": 50.886376179637935,
+   "complete_code_percent": 50.886376179637935,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

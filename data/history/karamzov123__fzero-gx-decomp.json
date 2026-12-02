@@ -4643,5 +4643,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-02T09:18:19Z",
+  "commit_sha": "5d0f5cc09b6ec52aadabd00031947161111412ff",
+  "commit_message": "Collapse main_rel replay.c into direct TU owning .rodata/.data/.bss",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

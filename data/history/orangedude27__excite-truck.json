@@ -6541,5 +6541,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T08:31:10Z",
+  "commit_sha": "3dc74c8088d72de65eb2ebbbe95e8430facf3fe3",
+  "commit_message": "Add prototypes for raw helper names used by fn_801E0890 saved_best candidate",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13464,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
