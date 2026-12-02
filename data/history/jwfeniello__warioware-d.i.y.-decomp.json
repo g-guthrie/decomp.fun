@@ -166,5 +166,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-02T11:34:37Z",
+  "commit_sha": "16da4ec9f33f3d66bab9c6406d2e63daf29ad4f9",
+  "commit_message": "Recover ten game editor control routines at 52.50%",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 52.504868,
+   "matched_code_percent": 52.5048690710223,
+   "complete_code_percent": 52.5048690710223,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
