@@ -405,5 +405,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-11-18T15:54:25Z",
+  "commit_sha": "2641224e22e75574a839c8d1ef904b4b538c1226",
+  "commit_message": "Clarify rail riding, snow actors, and course runtime contracts",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 0.0
+  }
  }
 ]
