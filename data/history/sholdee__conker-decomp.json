@@ -390,5 +390,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-03T07:21:59Z",
+  "commit_sha": "3667893b007172f2a7d54d8bc7d4f3d9249ab0a4",
+  "commit_message": "Merge pull request #373 from sholdee/idiom-datamove",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]
