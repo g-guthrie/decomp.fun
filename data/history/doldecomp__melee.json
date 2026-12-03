@@ -348,5 +348,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 100.0
   }
+ },
+ {
+  "timestamp": "2026-12-03T23:22:02Z",
+  "commit_sha": "cf1955f4cc84b60289d83509cea5031749318946",
+  "commit_message": "refactor(ftCrazyHand): replace raw motion state literals with named constants in squeeze and throw moves (#3689)",
+  "source": "report",
+  "version": "GALE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99997,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 100.0
+  }
  }
 ]
