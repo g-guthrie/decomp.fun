@@ -270,5 +270,19 @@
    "matched_data_percent": 35.521737360197186,
    "complete_data_percent": 11.659343102956882
   }
+ },
+ {
+  "timestamp": "2026-12-03T21:14:49Z",
+  "commit_sha": "7a847301fbecfd5242436c9a533fbb6f061ac475",
+  "commit_message": "Move \"Debug\" contents into \"Interface\"",
+  "source": "report",
+  "version": "usa",
+  "measures": {
+   "fuzzy_match_percent": 67.035095,
+   "matched_code_percent": 52.55182776141238,
+   "complete_code_percent": 27.517289100650444,
+   "matched_data_percent": 35.521737360197186,
+   "complete_data_percent": 11.659343102956882
+  }
  }
 ]

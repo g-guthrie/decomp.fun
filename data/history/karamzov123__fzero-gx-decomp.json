@@ -4839,5 +4839,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-03T20:27:16Z",
+  "commit_sha": "c82d9beccefc5d1888f8ec89ac0f2422846cc09c",
+  "commit_message": "Use signed halfwords for the profile mode selectors",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
