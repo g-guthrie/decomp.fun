@@ -3283,5 +3283,19 @@
    "matched_data_percent": 44.187355950781146,
    "complete_data_percent": 44.187355950781146
   }
+ },
+ {
+  "timestamp": "2026-12-03T18:39:07Z",
+  "commit_sha": "ef841bee89023689d6c5eb6b989badffed0e40ca",
+  "commit_message": "libcmt: fix Matching on 1.0 and 1.1 on some libcmt (#971)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 78.89493,
+   "matched_code_percent": 65.06074184705506,
+   "complete_code_percent": 35.91963988287305,
+   "matched_data_percent": 44.187486154167594,
+   "complete_data_percent": 44.187486154167594
+  }
  }
 ]
