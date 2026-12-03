@@ -404,5 +404,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T06:45:44Z",
+  "commit_sha": "30f0ba4ceb71d6be7196bc9cd3dfb8ade26c51e8",
+  "commit_message": "Match scene display window and selection widget",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 63.67176,
+   "matched_code_percent": 63.67175847583253,
+   "complete_code_percent": 63.67175847583253,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
