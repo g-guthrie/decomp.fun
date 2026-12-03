@@ -397,5 +397,19 @@
    "matched_data_percent": 99.49129928148224,
    "complete_data_percent": 93.46557205067997
   }
+ },
+ {
+  "timestamp": "2026-12-03T05:13:45Z",
+  "commit_sha": "47f8aa5fb2689bb703a157e8d616e295df3357aa",
+  "commit_message": "Ps2 prep (#142)",
+  "source": "report",
+  "version": "GQNE5D",
+  "measures": {
+   "fuzzy_match_percent": 89.936195,
+   "matched_code_percent": 89.74987938946751,
+   "complete_code_percent": 82.24534088414421,
+   "matched_data_percent": 99.49129928148224,
+   "complete_data_percent": 93.47507718521283
+  }
  }
 ]
