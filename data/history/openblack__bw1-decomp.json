@@ -3213,5 +3213,19 @@
    "matched_data_percent": 43.69092752079267,
    "complete_data_percent": 43.69092752079267
   }
+ },
+ {
+  "timestamp": "2026-12-03T14:18:21Z",
+  "commit_sha": "42e6401e6390d1509bbe27e3c74e243f671ce25a",
+  "commit_message": "CreatureInitialLesson: Set to Matching (#948)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 77.52335,
+   "matched_code_percent": 63.76184470322303,
+   "complete_code_percent": 35.3307592193196,
+   "matched_data_percent": 43.89885131420074,
+   "complete_data_percent": 43.89885131420074
+  }
  }
 ]

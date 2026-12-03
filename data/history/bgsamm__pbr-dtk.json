@@ -361,5 +361,19 @@
    "matched_data_percent": 4.968532998283618,
    "complete_data_percent": 4.6433659675602215
   }
+ },
+ {
+  "timestamp": "2026-12-03T14:20:34Z",
+  "commit_sha": "cf0a6af7ce33715e0d17d55c06e94e57538d4de5",
+  "commit_message": "GSmtx44: match and link unit 80223694 as gs/math/GSmtx44 (#59)",
+  "source": "report",
+  "version": "RPBP01",
+  "measures": {
+   "fuzzy_match_percent": 26.425014,
+   "matched_code_percent": 24.06611227022377,
+   "complete_code_percent": 3.401034302043884,
+   "matched_data_percent": 4.96885351778162,
+   "complete_data_percent": 4.643846746807225
+  }
  }
 ]
