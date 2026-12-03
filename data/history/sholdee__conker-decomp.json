@@ -362,5 +362,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-03T03:18:51Z",
+  "commit_sha": "2e767a0607660173137e78721c4aece9848c5f54",
+  "commit_message": "Merge pull request #368 from sholdee/readme-debug-matched",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

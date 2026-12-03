@@ -3185,5 +3185,19 @@
    "matched_data_percent": 43.69013847219193,
    "complete_data_percent": 43.69013847219193
   }
+ },
+ {
+  "timestamp": "2026-12-03T03:22:08Z",
+  "commit_sha": "f897a98e338efc9b2fbd3a9d9567f6814969630e",
+  "commit_message": "CreatureDirectControl: Work on Matching (#940)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 77.17627,
+   "matched_code_percent": 63.419397862235485,
+   "complete_code_percent": 34.2956792791178,
+   "matched_data_percent": 43.69007175928459,
+   "complete_data_percent": 43.69007175928459
+  }
  }
 ]
