@@ -446,5 +446,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T09:25:26Z",
+  "commit_sha": "8001e7448f10b08ba2f101c65b71a27b7a3c28c2",
+  "commit_message": "Match capacity check for selected slots",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 64.86606,
+   "matched_code_percent": 64.86606063646855,
+   "complete_code_percent": 64.86606063646855,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
