@@ -376,5 +376,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-03T03:38:34Z",
+  "commit_sha": "e072f462557c6da8c285eb48adcedb8f31c08a2c",
+  "commit_message": "Merge pull request #370 from sholdee/acc-debug-final",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]
