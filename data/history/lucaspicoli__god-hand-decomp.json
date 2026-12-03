@@ -976,5 +976,19 @@
    "matched_data_percent": 83.0149681769012,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-03T02:06:48Z",
+  "commit_sha": "6f3690b06a32a8a82c9c1838e8ce8dd37dfbf8d4",
+  "commit_message": "docs: docs cleanup, rename ratchet to retail gate",
+  "source": "report",
+  "version": "SLUS_215.03",
+  "measures": {
+   "fuzzy_match_percent": 64.328,
+   "matched_code_percent": 64.32800248208946,
+   "complete_code_percent": 63.72200597957918,
+   "matched_data_percent": 83.0149681769012,
+   "complete_data_percent": 0.0
+  }
  }
 ]

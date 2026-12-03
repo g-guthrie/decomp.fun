@@ -348,5 +348,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-03T02:21:36Z",
+  "commit_sha": "745b996f483b36ff10dd18eaa74c8761133bd057",
+  "commit_message": "Merge pull request #365 from sholdee/idiom-round3",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

@@ -390,5 +390,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T01:45:57Z",
+  "commit_sha": "e9c3c7eb0b2434507feb928b37adccc8164fabd9",
+  "commit_message": "Match transfer sprite animation completion",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 63.386597,
+   "matched_code_percent": 63.386592836193955,
+   "complete_code_percent": 63.386592836193955,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

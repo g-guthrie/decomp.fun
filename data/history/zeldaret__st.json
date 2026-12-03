@@ -569,5 +569,19 @@
    "matched_data_percent": 34.50167319457626,
    "complete_data_percent": 7.325072074360242
   }
+ },
+ {
+  "timestamp": "2026-12-03T02:17:10Z",
+  "commit_sha": "e6e9d614734b2faca37b65ea152467f1f09623b6",
+  "commit_message": "Update formatting rules (#209)",
+  "source": "report",
+  "version": "eur",
+  "measures": {
+   "fuzzy_match_percent": 16.833658,
+   "matched_code_percent": 12.726085263764142,
+   "complete_code_percent": 6.8487948731699,
+   "matched_data_percent": 34.52811159977602,
+   "complete_data_percent": 7.351510479559993
+  }
  }
 ]
