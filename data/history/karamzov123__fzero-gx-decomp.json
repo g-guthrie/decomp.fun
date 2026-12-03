@@ -4783,5 +4783,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-03T16:58:16Z",
+  "commit_sha": "fb584108009ba59349ebaf88bb467ec062236b53",
+  "commit_message": "title: name_entry.c is the shared name-entry TU, built whole in USA and Japan",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]

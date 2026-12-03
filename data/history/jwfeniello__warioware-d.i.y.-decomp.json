@@ -558,5 +558,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T17:21:51Z",
+  "commit_sha": "592db5f9a2029430de031666df7479ae58e6cb42",
+  "commit_message": "Match storage menu display configuration",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 69.504425,
+   "matched_code_percent": 69.50442663552894,
+   "complete_code_percent": 69.50442663552894,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
