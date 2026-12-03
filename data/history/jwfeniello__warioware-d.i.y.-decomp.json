@@ -600,5 +600,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T18:42:46Z",
+  "commit_sha": "261d44fad2a3671983f1c2e61021e2534e0e2694",
+  "commit_message": "Match menu scrolling and transfer record confirmation",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 70.17838,
+   "matched_code_percent": 70.17838816644696,
+   "complete_code_percent": 70.17838816644696,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
