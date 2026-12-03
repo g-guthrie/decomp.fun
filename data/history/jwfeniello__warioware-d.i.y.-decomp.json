@@ -572,5 +572,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T17:28:11Z",
+  "commit_sha": "205b5d7329a871db4b1561038a42efd9ccb88a71",
+  "commit_message": "Match transfer controls and timed menu page animations",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 69.62174,
+   "matched_code_percent": 69.62174045912946,
+   "complete_code_percent": 69.62174045912946,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
