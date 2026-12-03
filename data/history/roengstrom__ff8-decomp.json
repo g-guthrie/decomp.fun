@@ -928,5 +928,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-03T16:02:34Z",
+  "commit_sha": "c0221dcb56f5ae197ad6416888f8cea7f9f9c402",
+  "commit_message": "Merge branch 'decomp-chocobo-world'",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 76.637794,
+   "matched_code_percent": 76.63779696674075,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]

@@ -544,5 +544,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T16:30:02Z",
+  "commit_sha": "b48d36474a2b1cc3bc43b0b4845cd3041916699f",
+  "commit_message": "Match generator phrase table search",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 68.79981,
+   "matched_code_percent": 68.79981390342135,
+   "complete_code_percent": 68.79981390342135,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

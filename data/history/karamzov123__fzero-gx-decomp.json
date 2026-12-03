@@ -4769,5 +4769,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-03T16:13:42Z",
+  "commit_sha": "6e64890a2b0f9e432b8ee8905c1fa05ae3372de0",
+  "commit_message": "Build main_rel spline_c.c whole in PAL",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
