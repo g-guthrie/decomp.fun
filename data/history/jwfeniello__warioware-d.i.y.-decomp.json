@@ -460,5 +460,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T10:28:51Z",
+  "commit_sha": "c2721b55110905414af6bb089089916f6db883ff",
+  "commit_message": "Match song track preview setup and creation mode widgets",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 65.2306,
+   "matched_code_percent": 65.23059099347293,
+   "complete_code_percent": 65.23059099347293,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
