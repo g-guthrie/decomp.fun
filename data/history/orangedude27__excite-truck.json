@@ -6625,5 +6625,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-02T23:50:36Z",
+  "commit_sha": "8970f5b5152de47e5a3296a946121e397e6975e6",
+  "commit_message": "Restore the saved-best pragma block (dropping opt_propagation off made no difference, so keep the original baseline intact).",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13806,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
