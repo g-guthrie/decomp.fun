@@ -259,5 +259,19 @@
    "matched_data_percent": 1.1643902918345288,
    "complete_data_percent": 1.1643902918345288
   }
+ },
+ {
+  "timestamp": "2026-12-03T21:53:22Z",
+  "commit_sha": "cf298c2fd0f533a140f8fd0c6bc15dbeb1df967c",
+  "commit_message": "Merge branch 'main' of github.com:Swiftshine/key",
+  "source": "report",
+  "version": "RK5E01",
+  "measures": {
+   "fuzzy_match_percent": 2.9235532,
+   "matched_code_percent": 2.233759708585425,
+   "complete_code_percent": 0.9560458446305005,
+   "matched_data_percent": 1.1643902918345288,
+   "complete_data_percent": 1.1643902918345288
+  }
  }
 ]

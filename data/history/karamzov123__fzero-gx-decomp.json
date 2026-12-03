@@ -4853,5 +4853,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-03T21:58:54Z",
+  "commit_sha": "9c626609b66d0222141aebca52952185003e58fc",
+  "commit_message": "Collapse option/_prolog, customize/emb_memcard, and main_rel/{driver,print,rel_loader} into direct TUs",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
