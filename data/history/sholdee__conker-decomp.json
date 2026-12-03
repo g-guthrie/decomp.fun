@@ -404,5 +404,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-03T08:20:34Z",
+  "commit_sha": "e8fae9efced12bfc0f54c8fa7c519ebfbdcaeadb",
+  "commit_message": "Merge pull request #374 from sholdee/devc-cast-view-deref",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

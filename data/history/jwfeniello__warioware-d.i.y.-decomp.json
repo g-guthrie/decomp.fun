@@ -432,5 +432,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T08:34:35Z",
+  "commit_sha": "b30aa046f24c68069d8d717853a1d6c129896747",
+  "commit_message": "Match menu entry actions, timing settings, and panel positioning",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 64.527985,
+   "matched_code_percent": 64.52798518525276,
+   "complete_code_percent": 64.52798518525276,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
