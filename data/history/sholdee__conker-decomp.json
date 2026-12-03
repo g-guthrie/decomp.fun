@@ -432,5 +432,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-03T17:38:02Z",
+  "commit_sha": "0aab01ef9804baf9cc0644265e5e3b8e51cb5f65",
+  "commit_message": "Merge pull request #377 from sholdee/seo-discoverability",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

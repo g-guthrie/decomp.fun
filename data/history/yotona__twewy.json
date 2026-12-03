@@ -256,5 +256,19 @@
    "matched_data_percent": 29.49710137211116,
    "complete_data_percent": 7.9601865394673785
   }
+ },
+ {
+  "timestamp": "2026-12-03T18:17:28Z",
+  "commit_sha": "4be594838e1bd616ae7f457bd966a83de05006ff",
+  "commit_message": "extensive \"Battle\" progress",
+  "source": "report",
+  "version": "usa",
+  "measures": {
+   "fuzzy_match_percent": 67.035095,
+   "matched_code_percent": 52.55182776141238,
+   "complete_code_percent": 27.517289100650444,
+   "matched_data_percent": 35.521737360197186,
+   "complete_data_percent": 11.659343102956882
+  }
  }
 ]
