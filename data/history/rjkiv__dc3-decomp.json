@@ -2810,5 +2810,19 @@
    "matched_data_percent": 29.519987738381953,
    "complete_data_percent": 29.519987738381953
   }
+ },
+ {
+  "timestamp": "2026-12-03T19:42:23Z",
+  "commit_sha": "7c5b90bf8adcf5c62961ca5a65da2a19a06e9fcd",
+  "commit_message": "movedir context",
+  "source": "report",
+  "version": "373307D9",
+  "measures": {
+   "fuzzy_match_percent": 57.112385,
+   "matched_code_percent": 54.86193285806276,
+   "complete_code_percent": 39.02565707441518,
+   "matched_data_percent": 29.518036287234096,
+   "complete_data_percent": 29.518036287234096
+  }
  }
 ]

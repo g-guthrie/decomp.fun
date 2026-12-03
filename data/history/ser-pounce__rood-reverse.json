@@ -1293,5 +1293,19 @@
    "matched_data_percent": 70.69437255046958,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-12-03T20:10:59Z",
+  "commit_sha": "f8139490f193a74850c919aeb311f1a9d4a05053",
+  "commit_message": "Decomp libcard",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 97.41877,
+   "matched_code_percent": 97.4187682620371,
+   "complete_code_percent": 75.07778001226905,
+   "matched_data_percent": 71.1047844413222,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]

@@ -4825,5 +4825,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-03T20:24:58Z",
+  "commit_sha": "07072230dd5dca367bcd6f8fa6ae77c7b9d579f2",
+  "commit_message": "Keep profile startup allocations and scheduler state as pointers",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
