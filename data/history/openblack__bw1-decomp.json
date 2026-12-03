@@ -3227,5 +3227,19 @@
    "matched_data_percent": 43.89885131420074,
    "complete_data_percent": 43.89885131420074
   }
+ },
+ {
+  "timestamp": "2026-12-03T15:05:56Z",
+  "commit_sha": "c62920426cb1fa29c157b554ecfd8ef5c40cf36c",
+  "commit_message": "CreatureSigmoid: Set to Matching (#956)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 78.07905,
+   "matched_code_percent": 64.29412432721703,
+   "complete_code_percent": 35.6599948270106,
+   "matched_data_percent": 44.000287574430565,
+   "complete_data_percent": 44.000287574430565
+  }
  }
 ]

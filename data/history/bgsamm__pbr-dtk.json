@@ -375,5 +375,19 @@
    "matched_data_percent": 4.96885351778162,
    "complete_data_percent": 4.643846746807225
   }
+ },
+ {
+  "timestamp": "2026-12-03T14:29:13Z",
+  "commit_sha": "e97cd0379eb944252cc517872c0c3fe83d8a7262",
+  "commit_message": "GSmath: wrap the remaining gs vector code in GSvec, GSvec2 and GSquat (#60)",
+  "source": "report",
+  "version": "RPBP01",
+  "measures": {
+   "fuzzy_match_percent": 26.426233,
+   "matched_code_percent": 24.143338837745105,
+   "complete_code_percent": 3.401034302043884,
+   "matched_data_percent": 4.96885351778162,
+   "complete_data_percent": 4.643846746807225
+  }
  }
 ]

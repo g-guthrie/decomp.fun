@@ -530,5 +530,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T15:26:35Z",
+  "commit_sha": "a05a587935cb4a5046b09a98b6be8ec43d2d89de",
+  "commit_message": "Match arrangement pattern movement and playback animation",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 68.33384,
+   "matched_code_percent": 68.33384266628961,
+   "complete_code_percent": 68.33384266628961,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
