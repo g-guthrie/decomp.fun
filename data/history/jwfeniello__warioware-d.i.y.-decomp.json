@@ -488,5 +488,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T12:35:33Z",
+  "commit_sha": "0f8bf511339d41f78d9abe8eef1a36d977e7116b",
+  "commit_message": "Match selection actor positioning, entrance and exit",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 66.84398,
+   "matched_code_percent": 66.84397535132571,
+   "complete_code_percent": 66.84397535132571,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
