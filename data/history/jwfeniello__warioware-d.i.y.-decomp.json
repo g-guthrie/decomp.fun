@@ -502,5 +502,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T13:27:53Z",
+  "commit_sha": "392235e643f2e15981701ae5376d666b084826b8",
+  "commit_message": "Match introductory microgame round selection",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 67.45408,
+   "matched_code_percent": 67.45408021309883,
+   "complete_code_percent": 67.45408021309883,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
