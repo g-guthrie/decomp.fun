@@ -474,5 +474,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T11:25:46Z",
+  "commit_sha": "d4f7cc2c351954111ff3faaf91f3e190899b872c",
+  "commit_message": "Match the frame size picker",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 65.89197,
+   "matched_code_percent": 65.89196363818812,
+   "complete_code_percent": 65.89196363818812,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

@@ -592,5 +592,19 @@
    "matched_data_percent": 99.99433139715117,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-03T10:29:18Z",
+  "commit_sha": "c5f1b3508b33cd830f501067bd56bbaad803b1d4",
+  "commit_message": "format",
+  "source": "report",
+  "version": "jp",
+  "measures": {
+   "fuzzy_match_percent": 99.67771,
+   "matched_code_percent": 99.67771251246815,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 99.99433139715117,
+   "complete_data_percent": 0.0
+  }
  }
 ]
