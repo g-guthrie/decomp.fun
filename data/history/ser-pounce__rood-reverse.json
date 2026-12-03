@@ -1279,5 +1279,19 @@
    "matched_data_percent": 70.66849071951489,
    "complete_data_percent": 45.384483842342675
   }
+ },
+ {
+  "timestamp": "2026-12-03T19:02:36Z",
+  "commit_sha": "bcd4b5faea7bef99e1073f9cf24e29be64de07a7",
+  "commit_message": "Decomp DSSYS_2",
+  "source": "report",
+  "version": "SLUS_010.40",
+  "measures": {
+   "fuzzy_match_percent": 97.30785,
+   "matched_code_percent": 97.30785278581577,
+   "complete_code_percent": 75.04632750037585,
+   "matched_data_percent": 70.69437255046958,
+   "complete_data_percent": 45.384483842342675
+  }
  }
 ]

@@ -614,5 +614,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T19:21:24Z",
+  "commit_sha": "53ceb273ab95fb5f28c3b40cbd0d3ea16241058a",
+  "commit_message": "Match stage player markers and score digit alignment",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 70.43089,
+   "matched_code_percent": 70.43089568100856,
+   "complete_code_percent": 70.43089568100856,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
