@@ -6639,5 +6639,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-03T00:54:06Z",
+  "commit_sha": "7ab1a5503635d5af2668b5f1f0b07dbbc4cf613f",
+  "commit_message": "Drop the unused early declaration (a global 0.5f approach measured worse); the file already declares it later",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.13855,
+   "matched_code_percent": 50.635557379822416,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

@@ -376,5 +376,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T01:35:36Z",
+  "commit_sha": "6085e7bcf9d3cb6f6a2b27f1b6ae5817ab0a798b",
+  "commit_message": "Match transfer prompt routing and selection records",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 63.26837,
+   "matched_code_percent": 63.268366774462805,
+   "complete_code_percent": 63.268366774462805,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
