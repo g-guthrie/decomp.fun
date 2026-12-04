@@ -3311,5 +3311,19 @@
    "matched_data_percent": 44.69355250612587,
    "complete_data_percent": 44.69355250612587
   }
+ },
+ {
+  "timestamp": "2026-12-03T23:17:06Z",
+  "commit_sha": "93ed70e3fa8c9a94735c546e7bca2493cfcfed3a",
+  "commit_message": "LH3DDivers: Improve matching across Windows profiles (#970)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 79.033226,
+   "matched_code_percent": 65.24955948249305,
+   "complete_code_percent": 36.27262364592382,
+   "matched_data_percent": 44.6931885403986,
+   "complete_data_percent": 44.6931885403986
+  }
  }
 ]

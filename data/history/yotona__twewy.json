@@ -284,5 +284,19 @@
    "matched_data_percent": 35.521737360197186,
    "complete_data_percent": 11.659343102956882
   }
+ },
+ {
+  "timestamp": "2026-12-04T00:05:30Z",
+  "commit_sha": "f5c9d75e9e6a0d004345fb377790e4355dfff295",
+  "commit_message": "dissolve some delink gaps",
+  "source": "report",
+  "version": "usa",
+  "measures": {
+   "fuzzy_match_percent": 67.03544,
+   "matched_code_percent": 52.56954192285641,
+   "complete_code_percent": 27.517289100650444,
+   "matched_data_percent": 37.49357922299202,
+   "complete_data_percent": 13.618937846878563
+  }
  }
 ]

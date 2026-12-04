@@ -582,5 +582,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-03T23:46:38Z",
+  "commit_sha": "fdfbf9e84f4116139c22258e589ab161d619e11e",
+  "commit_message": "arm9: corpus marathon V30 improves 9 fuzzy and 3 exact functions",
+  "source": "report",
+  "version": "us",
+  "measures": {
+   "fuzzy_match_percent": 54.10593069871766,
+   "matched_code_percent": 6.516864343958488,
+   "complete_code_percent": 6.516864343958488,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

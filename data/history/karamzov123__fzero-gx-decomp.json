@@ -4867,5 +4867,19 @@
    "matched_data_percent": 99.99952647862476,
    "complete_data_percent": 99.99952647862476
   }
+ },
+ {
+  "timestamp": "2026-12-04T00:56:42Z",
+  "commit_sha": "9b1fcf3ae9c49f22389c4f2ca1908a802b76bf2d",
+  "commit_message": "Return the allocator diagnostic filename to alloc.c",
+  "source": "report",
+  "version": "GFZE01",
+  "measures": {
+   "fuzzy_match_percent": 99.99999,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.99952647862476,
+   "complete_data_percent": 99.99952647862476
+  }
  }
 ]
