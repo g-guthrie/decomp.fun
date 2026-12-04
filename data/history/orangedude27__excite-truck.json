@@ -6765,5 +6765,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T17:14:50Z",
+  "commit_sha": "dc079b37752f03826758e91909552c3531ec36d2",
+  "commit_message": "Rename lbl_8055E3C8 to sCurrentGameTime",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.32042,
+   "matched_code_percent": 50.778234864449836,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
