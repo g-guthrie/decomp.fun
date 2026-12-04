@@ -942,5 +942,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-04T11:39:00Z",
+  "commit_sha": "ac3cc26ce0b0d82c48f3e9d57c2ebcac447aae1b",
+  "commit_message": "Merge pull request #243 from dargor123/decomp-we_object2-part1",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 76.8342,
+   "matched_code_percent": 76.83420063190745,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]

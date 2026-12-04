@@ -6695,5 +6695,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T12:16:06Z",
+  "commit_sha": "f4aa49634f8957e76cf801cef3cb0fc027d5a34b",
+  "commit_message": "Rename lbl_804DB434 to gBoneTailMatrix",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.248955,
+   "matched_code_percent": 50.71909189977431,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
