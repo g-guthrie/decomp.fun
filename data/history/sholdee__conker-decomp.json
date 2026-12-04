@@ -446,5 +446,19 @@
    "matched_data_percent": 99.77519439525753,
    "complete_data_percent": 99.77519439525753
   }
+ },
+ {
+  "timestamp": "2026-12-04T09:24:51Z",
+  "commit_sha": "6933cc472d9fabcd8f92cc3f0a6bc9f2484cc3ac",
+  "commit_message": "Merge pull request #379 from sholdee/complete-struct-types",
+  "source": "report",
+  "version": "eu",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 99.77519439525753,
+   "complete_data_percent": 99.77519439525753
+  }
  }
 ]

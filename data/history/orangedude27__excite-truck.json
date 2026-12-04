@@ -6667,5 +6667,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T10:15:35Z",
+  "commit_sha": "c7a054ff0e2bd6de107d9da4781bf13e38362534",
+  "commit_message": "Rename fn_8024B3E8 to buildArchiveEntryList",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.17514,
+   "matched_code_percent": 50.715026640561575,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
