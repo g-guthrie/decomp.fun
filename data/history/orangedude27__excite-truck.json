@@ -6807,5 +6807,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T20:06:09Z",
+  "commit_sha": "5af96ef8e8edc0703aaaf5687ded7bf3c85d2ea2",
+  "commit_message": "Tidy computeBoxBounds (still matches)",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.355545,
+   "matched_code_percent": 50.84773768324812,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

@@ -3381,5 +3381,19 @@
    "matched_data_percent": 44.80833714494008,
    "complete_data_percent": 44.80833714494008
   }
+ },
+ {
+  "timestamp": "2026-12-04T20:10:18Z",
+  "commit_sha": "6d73473725b677e502ae33a22a2e82d36a5f3ffe",
+  "commit_message": "Harvest symbols from other PRs (#983)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 79.621635,
+   "matched_code_percent": 65.82491540924073,
+   "complete_code_percent": 36.01698367823318,
+   "matched_data_percent": 44.80851624181516,
+   "complete_data_percent": 44.80851624181516
+  }
  }
 ]
