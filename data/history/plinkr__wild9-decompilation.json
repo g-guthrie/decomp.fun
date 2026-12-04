@@ -159,5 +159,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-04T15:00:45Z",
+  "commit_sha": "14f56997c1344c533b57792c2a0daade6144c4a9",
+  "commit_message": "feat: link the image from one object per function and match 41 more",
+  "source": "report",
+  "version": "slus_004.25",
+  "measures": {
+   "fuzzy_match_percent": 97.19274,
+   "matched_code_percent": 97.19273837039697,
+   "complete_code_percent": 2.153131521665956,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

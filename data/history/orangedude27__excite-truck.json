@@ -6737,5 +6737,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T15:16:09Z",
+  "commit_sha": "caa45f6e6b76ebaa303557ba285742786c9f4557",
+  "commit_message": "Remove trailing #pragma scheduling on after fn_802057A8",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.309845,
+   "matched_code_percent": 50.74663075250571,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
