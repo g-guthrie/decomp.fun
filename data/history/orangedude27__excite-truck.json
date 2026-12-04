@@ -6709,5 +6709,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T13:11:58Z",
+  "commit_sha": "52815881761a19241125328cec715ba6dc836547",
+  "commit_message": "Match fn_80021F88",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.293015,
+   "matched_code_percent": 50.73128767741251,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

@@ -3353,5 +3353,19 @@
    "matched_data_percent": 44.7409255519067,
    "complete_data_percent": 44.7409255519067
   }
+ },
+ {
+  "timestamp": "2026-12-04T12:59:57Z",
+  "commit_sha": "d42f53dc1cf26c7be6efaa2a75dae04b1783d699",
+  "commit_message": "splits: Make all CRT$CU .rdata$r and .bss splits contiguous (#980)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 79.14663,
+   "matched_code_percent": 65.36756859108314,
+   "complete_code_percent": 35.95045819183492,
+   "matched_data_percent": 44.73775514890824,
+   "complete_data_percent": 44.73775514890824
+  }
  }
 ]
