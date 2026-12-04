@@ -6681,5 +6681,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T11:16:31Z",
+  "commit_sha": "e4a1b515dbfe6cbc2e58b0b3302ef2b0d84bea3a",
+  "commit_message": "Rename fn_80203E88 to setupCarPreviewScreen",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.15829,
+   "matched_code_percent": 50.715026640561575,
+   "complete_code_percent": 3.3968519157206196,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

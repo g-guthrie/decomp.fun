@@ -389,5 +389,19 @@
    "matched_data_percent": 4.96885351778162,
    "complete_data_percent": 4.643846746807225
   }
+ },
+ {
+  "timestamp": "2026-12-04T11:04:31Z",
+  "commit_sha": "9e0942b78dacaafa010c83557eebbe2a37b531a6",
+  "commit_message": "GSmodel: decompile vertex buffers, skinning and deformers (#61)",
+  "source": "report",
+  "version": "RPBP01",
+  "measures": {
+   "fuzzy_match_percent": 26.681545,
+   "matched_code_percent": 24.398651254313712,
+   "complete_code_percent": 3.401034302043884,
+   "matched_data_percent": 4.980392219709706,
+   "complete_data_percent": 4.643846746807225
+  }
  }
 ]
