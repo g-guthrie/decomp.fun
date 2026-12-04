@@ -698,5 +698,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-04T22:15:16Z",
+  "commit_sha": "6aeb16814b644ffd1f762bb9e5e649086a718979",
+  "commit_message": "Recover object setup, pixel collisions, mask drawing and menu backgrounds",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 71.841576,
+   "matched_code_percent": 71.84158072623278,
+   "complete_code_percent": 71.84158072623278,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]
