@@ -6793,5 +6793,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T19:10:18Z",
+  "commit_sha": "bf691b8e1a40c57ceaa658b4a8f410fa49cad45a",
+  "commit_message": "Rename fn_8021749C to UiGroup_PointerDown",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.34702,
+   "matched_code_percent": 50.83777124130723,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
