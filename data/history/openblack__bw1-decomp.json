@@ -3339,5 +3339,19 @@
    "matched_data_percent": 44.7730123847286,
    "complete_data_percent": 44.7730123847286
   }
+ },
+ {
+  "timestamp": "2026-12-04T02:27:40Z",
+  "commit_sha": "657a1b946a4819a98a14d321a537e25941399510",
+  "commit_message": "DialogBoxKeyBinding: Work on Matching (#975)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 79.14663,
+   "matched_code_percent": 65.36756859108314,
+   "complete_code_percent": 35.95045819183492,
+   "matched_data_percent": 44.7409255519067,
+   "complete_data_percent": 44.7409255519067
+  }
  }
 ]
