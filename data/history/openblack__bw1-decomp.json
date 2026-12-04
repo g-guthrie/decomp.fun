@@ -3325,5 +3325,19 @@
    "matched_data_percent": 44.6931885403986,
    "complete_data_percent": 44.6931885403986
   }
+ },
+ {
+  "timestamp": "2026-12-04T01:10:18Z",
+  "commit_sha": "36d21dd2f00913c41f8834e0a1b4105f330cae26",
+  "commit_message": "DanceShape: Set to Matching (#976)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 79.07258,
+   "matched_code_percent": 65.29356140638421,
+   "complete_code_percent": 36.324571650831494,
+   "matched_data_percent": 44.7730123847286,
+   "complete_data_percent": 44.7730123847286
+  }
  }
 ]
