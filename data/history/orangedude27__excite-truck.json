@@ -6723,5 +6723,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T14:16:57Z",
+  "commit_sha": "ac3f2f338938dc31daef235ee9eae7c45bff6d9a",
+  "commit_message": "Rename fn_801E0150 to destroyEffectManager",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.29652,
+   "matched_code_percent": 50.736795447958784,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
