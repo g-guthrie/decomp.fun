@@ -642,5 +642,19 @@
    "matched_data_percent": null,
    "complete_data_percent": null
   }
+ },
+ {
+  "timestamp": "2026-12-04T18:17:42Z",
+  "commit_sha": "b10bcde53fafd4f3bd1cd3f3a804faec3dbc61a6",
+  "commit_message": "Match microgame rule triggers, sprite frames and packed tile conversion",
+  "source": "report",
+  "version": "UORE",
+  "measures": {
+   "fuzzy_match_percent": 70.73796,
+   "matched_code_percent": 70.73795503578253,
+   "complete_code_percent": 70.73795503578253,
+   "matched_data_percent": null,
+   "complete_data_percent": null
+  }
  }
 ]

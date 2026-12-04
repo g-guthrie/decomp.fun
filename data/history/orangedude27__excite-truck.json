@@ -6779,5 +6779,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-04T18:15:09Z",
+  "commit_sha": "223f66264ffe2f599638b8fb9c2e5a09c32c84fe",
+  "commit_message": "Rename lbl_805630C8 to kShadowQuadMin",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.32336,
+   "matched_code_percent": 50.798692297907444,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
