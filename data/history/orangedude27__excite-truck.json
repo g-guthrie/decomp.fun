@@ -6919,5 +6919,19 @@
    "matched_data_percent": 3.515656369106083,
    "complete_data_percent": 3.472106397830532
   }
+ },
+ {
+  "timestamp": "2026-12-05T08:15:48Z",
+  "commit_sha": "ad07d3cbf16a9f5b2a8d1f0766b3acba595287c7",
+  "commit_message": "Rename fn_800121A4 to playNextDashSound",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.10804,
+   "matched_code_percent": 56.44861577923807,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]
