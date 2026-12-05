@@ -6947,5 +6947,19 @@
    "matched_data_percent": 3.515656369106083,
    "complete_data_percent": 3.472106397830532
   }
+ },
+ {
+  "timestamp": "2026-12-05T10:14:16Z",
+  "commit_sha": "d9477b962690d8fb4c21aa12b188387d03f56c35",
+  "commit_message": "comment-only sync with fn_802CEAC4 -> gxSelectRenderMode rename (file is not a build unit)",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.13223,
+   "matched_code_percent": 56.44861577923807,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]
