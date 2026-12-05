@@ -6989,5 +6989,19 @@
    "matched_data_percent": 3.515656369106083,
    "complete_data_percent": 3.472106397830532
   }
+ },
+ {
+  "timestamp": "2026-12-05T13:13:52Z",
+  "commit_sha": "5b2c1ecc5baf83b21c2440783a68d65242904ef2",
+  "commit_message": "Dead orphan copy: drop fn_8006B598 identifier.",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.13361,
+   "matched_code_percent": 56.44861577923807,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]

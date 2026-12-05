@@ -956,5 +956,19 @@
    "matched_data_percent": 92.15701800401848,
    "complete_data_percent": 0.0
   }
+ },
+ {
+  "timestamp": "2026-12-05T13:06:39Z",
+  "commit_sha": "9c1f5622fe2eca8b8389383618ea9a32cb486645",
+  "commit_message": "Merge pull request #244 from dargor123/decomp-world",
+  "source": "report",
+  "version": "SLUS_008.92",
+  "measures": {
+   "fuzzy_match_percent": 77.193886,
+   "matched_code_percent": 77.19388586851046,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 92.15701800401848,
+   "complete_data_percent": 0.0
+  }
  }
 ]
