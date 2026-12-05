@@ -6905,5 +6905,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-05T07:16:54Z",
+  "commit_sha": "4f42153635a492355baee7b5560569ce096062b9",
+  "commit_message": "Rename fn_8027DEDC to resolveDefaultVehicle",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.09816,
+   "matched_code_percent": 56.248893528238476,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]
