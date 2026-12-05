@@ -6975,5 +6975,19 @@
    "matched_data_percent": 3.515656369106083,
    "complete_data_percent": 3.472106397830532
   }
+ },
+ {
+  "timestamp": "2026-12-05T12:14:41Z",
+  "commit_sha": "51b061ff383af24fb8f42d147b62f721095baf64",
+  "commit_message": "comment sync: fn_802CEAC4 is now named gxInitRenderMode",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.13361,
+   "matched_code_percent": 56.44861577923807,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]
