@@ -1401,5 +1401,19 @@
    "matched_data_percent": 100.0,
    "complete_data_percent": 0.5698983795660533
   }
+ },
+ {
+  "timestamp": "2026-12-05T11:06:05Z",
+  "commit_sha": "df077d6cb2aec583375d460103fcf2f4fe6dabad",
+  "commit_message": "docs: refactor and rework guide (#250)",
+  "source": "report",
+  "version": "SCES_509.16",
+  "measures": {
+   "fuzzy_match_percent": 100.0,
+   "matched_code_percent": 100.0,
+   "complete_code_percent": 100.0,
+   "matched_data_percent": 100.0,
+   "complete_data_percent": 0.5698983795660533
+  }
  }
 ]
