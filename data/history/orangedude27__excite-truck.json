@@ -6877,5 +6877,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-05T01:15:59Z",
+  "commit_sha": "6f09394655ccd9c3d26faea8dc39225bca79c0d8",
+  "commit_message": "Rename lbl_8055E000 to gResourceSetList",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.39446,
+   "matched_code_percent": 51.045230598550404,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]
