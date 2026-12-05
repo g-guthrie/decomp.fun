@@ -2908,5 +2908,19 @@
    "matched_data_percent": 29.518036287234096,
    "complete_data_percent": 29.518036287234096
   }
+ },
+ {
+  "timestamp": "2026-12-05T02:25:44Z",
+  "commit_sha": "839a2e28a76ec771f45e5ae3f11fc35d18304bc0",
+  "commit_message": "tex context",
+  "source": "report",
+  "version": "373307D9",
+  "measures": {
+   "fuzzy_match_percent": 57.13188,
+   "matched_code_percent": 54.86691385980118,
+   "complete_code_percent": 39.02565707441518,
+   "matched_data_percent": 29.518036287234096,
+   "complete_data_percent": 29.518036287234096
+  }
  }
 ]
