@@ -6863,5 +6863,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-05T00:12:02Z",
+  "commit_sha": "9ffe97aa5ed7bd6dbe4954078186d563d7fd1678",
+  "commit_message": "Tidy MRollRecordOption_constructor (still matches)",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.39119,
+   "matched_code_percent": 51.03605098097328,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

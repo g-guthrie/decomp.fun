@@ -2894,5 +2894,19 @@
    "matched_data_percent": 29.518036287234096,
    "complete_data_percent": 29.518036287234096
   }
+ },
+ {
+  "timestamp": "2026-12-04T23:49:32Z",
+  "commit_sha": "f3794a91c6a2f4973309e292d5015448c2d32ef1",
+  "commit_message": "movedir updateoverlay is closer",
+  "source": "report",
+  "version": "373307D9",
+  "measures": {
+   "fuzzy_match_percent": 57.131744,
+   "matched_code_percent": 54.86360411522499,
+   "complete_code_percent": 39.02565707441518,
+   "matched_data_percent": 29.518036287234096,
+   "complete_data_percent": 29.518036287234096
+  }
  }
 ]

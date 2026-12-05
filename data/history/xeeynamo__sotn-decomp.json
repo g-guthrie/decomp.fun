@@ -1347,5 +1347,19 @@
    "matched_data_percent": 75.73642771034616,
    "complete_data_percent": 24.23039702081266
   }
+ },
+ {
+  "timestamp": "2026-12-04T23:21:16Z",
+  "commit_sha": "469b38ce96816e82951b8ed3fb2180b842644331",
+  "commit_message": "Decompile multiple functions in `sat/zero_1.c` (#3874)",
+  "source": "report",
+  "version": "pspeu",
+  "measures": {
+   "fuzzy_match_percent": 83.20696,
+   "matched_code_percent": 83.1714881307083,
+   "complete_code_percent": 0.0,
+   "matched_data_percent": 75.73642771034616,
+   "complete_data_percent": 24.23039702081266
+  }
  }
 ]
