@@ -6891,5 +6891,19 @@
    "matched_data_percent": 3.474263087749968,
    "complete_data_percent": 3.471946603493567
   }
+ },
+ {
+  "timestamp": "2026-12-05T02:16:12Z",
+  "commit_sha": "62030894857e0769255dd29e6a448ac3daa66859",
+  "commit_message": "Rename fn_80131234 to getLocalizedText",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 90.43391,
+   "matched_code_percent": 51.07998200794955,
+   "complete_code_percent": 3.4131129525715385,
+   "matched_data_percent": 3.474263087749968,
+   "complete_data_percent": 3.471946603493567
+  }
  }
 ]

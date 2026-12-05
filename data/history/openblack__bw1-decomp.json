@@ -3395,5 +3395,19 @@
    "matched_data_percent": 44.80851624181516,
    "complete_data_percent": 44.80851624181516
   }
+ },
+ {
+  "timestamp": "2026-12-05T01:30:49Z",
+  "commit_sha": "8673fc4d7536de521317e274344020c573218fff",
+  "commit_message": "LH3DPrimitive: Work on Matching (#895)",
+  "source": "report",
+  "version": "BW1W120",
+  "measures": {
+   "fuzzy_match_percent": 79.65662,
+   "matched_code_percent": 66.8587887495952,
+   "complete_code_percent": 36.01698367823318,
+   "matched_data_percent": 44.80851624181516,
+   "complete_data_percent": 44.80851624181516
+  }
  }
 ]
