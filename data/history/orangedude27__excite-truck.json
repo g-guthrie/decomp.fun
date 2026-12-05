@@ -7003,5 +7003,19 @@
    "matched_data_percent": 3.515656369106083,
    "complete_data_percent": 3.472106397830532
   }
+ },
+ {
+  "timestamp": "2026-12-05T14:15:59Z",
+  "commit_sha": "cb93b079b4db9c92e791922bc6b407121798a29a",
+  "commit_message": "Free the WUDiRemoveDevice name for the real symbol rename of fn_8006B598.",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.13578,
+   "matched_code_percent": 56.44861577923807,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]
