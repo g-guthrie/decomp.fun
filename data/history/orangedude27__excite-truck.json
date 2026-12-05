@@ -6933,5 +6933,19 @@
    "matched_data_percent": 3.515656369106083,
    "complete_data_percent": 3.472106397830532
   }
+ },
+ {
+  "timestamp": "2026-12-05T09:16:42Z",
+  "commit_sha": "63bdf4a9247bdb19532751e0820a9f2c407b99b6",
+  "commit_message": "Rename lbl_802FA0A8 to gControlInfoTable",
+  "source": "report",
+  "version": "REXE01",
+  "measures": {
+   "fuzzy_match_percent": 91.11003,
+   "matched_code_percent": 56.44861577923807,
+   "complete_code_percent": 3.426095554573482,
+   "matched_data_percent": 3.515656369106083,
+   "complete_data_percent": 3.472106397830532
+  }
  }
 ]

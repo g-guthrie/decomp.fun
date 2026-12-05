@@ -53,5 +53,19 @@
    "complete_code_percent": 0.26,
    "fuzzy_match_percent": 1.58
   }
+ },
+ {
+  "timestamp": "2026-12-05T08:27:36Z",
+  "commit_sha": "a65e7398c18e3e3fe2fee6b15cac30ba6742cb9d",
+  "commit_message": "TESClass and TESKey",
+  "source": "report",
+  "version": "425307E0",
+  "measures": {
+   "fuzzy_match_percent": 1.5996076,
+   "matched_code_percent": 1.387017595510135,
+   "complete_code_percent": 0.28460232699508947,
+   "matched_data_percent": 0.4117282893367059,
+   "complete_data_percent": 0.3131415581735579
+  }
  }
 ]
